@@ -1,0 +1,325 @@
+﻿source_url,container_type,container_index,row_index,cells_raw
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,1,1, | Country/territory* | %**
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,1,2,1 | South Korea | 0.87
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,1,3,2 | Pakistan | 0.76
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,1,4,3 | China | 0.71
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,1,5,4 | Libya | 0.49
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,1,6,5 | Tajikistan | 0.46
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,1,7,6 | Turkmenistan | 0.38
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,1,8,7 | Cameroon | 0.38
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,1,9,8 | Indonesia | 0.36
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,1,10,9 | Bangladesh | 0.36
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,1,11,10 | Mozambique | 0.34
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,2,1, | Name | Verdict | %*
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,2,2,1 | (generic verdict) | Trojan-Ransom.Win32.Gen | 28.02
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,2,3,2 | WannaCry | Trojan-Ransom.Win32.Wanna | 7.14
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,2,4,3 | (generic verdict) | Trojan-Ransom.Win32.Crypren | 6.27
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,2,5,4 | (generic verdict) | Trojan-Ransom.Win32.Agent | 4.89
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,2,6,5 | (generic verdict) | Trojan-Ransom.Win32.Encoder | 4.65
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,2,7,6 | (generic verdict) | Trojan-Ransom.Python.Agent | 3.07
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,2,8,7 | (generic verdict) | Trojan-Ransom.Win32.Crypmod | 2.70
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,2,9,8 | (generic verdict) | Trojan-Ransom.MSIL.Agent | 2.45
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,2,10,9 | PolyRansom/VirLock | Virus.Win32.PolyRansom / Trojan-Ransom.Win32.PolyRansom | 2.31
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,2,11,10 | (generic verdict) | Trojan-Ransom.Win32.Phny | 2.12
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,3,1, | Country/territory* | %**
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,3,2,1 | Mali | 1.56
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,3,3,2 | Senegal | 1.54
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,3,4,3 | Tanzania | 1.32
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,3,5,4 | Panama | 1.04
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,3,6,5 | Bangladesh | 1.03
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,3,7,6 | Ethiopia | 0.87
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,3,8,7 | Costa Rica | 0.67
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,3,9,8 | Bolivia | 0.67
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,3,10,9 | Côte d’Ivoire | 0.65
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,3,11,10 | Kazakhstan | 0.62
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,4,1,Country/territory | %* Q1 2026 | %* Q2 2026
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,4,2,Brazil | 1.13 | 1.13
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,4,3,China | 1.04 | 1.28
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,4,4,Hong Kong | 0.92 | 0.49
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,4,5,Singapore | 0.85 | 0.19
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,4,6,France | 0.62 | 1.18
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,4,7,Mexico | 0.43 | 0.72
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,4,8,India | 0.41 | 0.42
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,4,9,Thailand | 0.40 | 0.24
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,4,10,Germany | 0.33 | 0.71
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,4,11,The Netherlands | 0.31 | 0.62
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,5,1,Country/territory | Q1 2026 | Q2 2026
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,5,2,The Netherlands | 17.57% | 21.18%
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,5,3,Germany | 10.34% | 16.73%
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,5,4,United States | 23.74% | 6.76%
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,5,5,Bulgaria | 1.10% | 5.50%
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,5,6,Sweden | 2.09% | 4.93%
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,5,7,Panama | 6.34% | 4.67%
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,5,8,Luxembourg | 0.16% | 4.62%
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,5,9,Romania | 5.82% | 4.06%
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,5,10,Vietnam | 3.50% | 3.91%
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,5,11,India | 6.05% | 2.78%
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,6,1,Country/territory | Q1 2026 | Q2 2026
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,6,2,Pakistan | 27.31% | 36.60%
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,6,3,China | 39.54% | 35.62%
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,6,4,Russian Federation | 8.25% | 8.75%
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,6,5,India | 4.66% | 4.19%
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,6,6,Brazil | 3.30% | 3.34%
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,6,7,United States | 0.45% | 3.03%
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,6,8,Indonesia | 6.71% | 1.52%
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,6,9,Philippines | 0.36% | 0.95%
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,6,10,France | 0.17% | 0.84%
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,6,11,Thailand | 0.55% | 0.66%
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,7,1, | Country/territory* | %**
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,7,2,1 | Bangladesh | 11.71
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,7,3,2 | India | 7.40
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,7,4,3 | Tajikistan | 7.13
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,7,5,4 | Venezuela | 7.05
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,7,6,5 | New Zealand | 6.58
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,7,7,6 | Vietnam | 6.34
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,7,8,7 | Taiwan | 6.28
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,7,9,8 | Belgium | 6.24
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,7,10,9 | France | 5.97
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,7,11,10 | Hungary | 5.92
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,7,12,11 | Nepal | 5.91
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,7,13,12 | Portugal | 5.86
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,7,14,13 | Italy | 5.77
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,7,15,14 | Costa Rica | 5.72
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,7,16,15 | Canada | 5.65
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,7,17,16 | Qatar | 5.61
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,7,18,17 | Dominican Republic | 5.52
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,7,19,18 | Palestine | 5.48
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,7,20,19 | Greece | 5.47
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,7,21,20 | UAE | 5.43
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,8,1, | Country/territory* | %**
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,8,2,1 | Turkmenistan | 46.38
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,8,3,2 | Cuba | 29.70
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,8,4,3 | Tajikistan | 28.46
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,8,5,4 | Afghanistan | 28.19
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,8,6,5 | Yemen | 27.85
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,8,7,6 | Burundi | 26.82
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,8,8,7 | Mozambique | 25.01
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,8,9,8 | Republic of the Congo | 24.88
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,8,10,9 | Syria | 23.17
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,8,11,10 | Uzbekistan | 22.49
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,8,12,11 | China | 21.92
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,8,13,12 | Nicaragua | 21.60
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,8,14,13 | Cameroon | 21.47
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,8,15,14 | Bangladesh | 20.43
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,8,16,15 | Democratic Republic of the Congo | 20.25
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,8,17,16 | Algeria | 19.78
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,8,18,17 | Uganda | 19.48
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,8,19,18 | Ethiopia | 18.57
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,8,20,19 | Tanzania | 18.54
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,table,8,21,20 | Mali | 18.53
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,1,1,Home Products
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,1,2,Small Business 1-50 employees
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,1,3,Medium Business 51-999 employees
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,1,4,Enterprise 1000+ employees
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,2,1,CompanyAccount Get In Touch Dark mode off English Russian Spanish Brazil
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,3,1,Russian
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,3,2,Spanish
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,3,3,Brazil
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,4,1,"Solutions Internet of Things & Embedded Security Learn More Internet of Things & Embedded Security Industrial Cybersecurity Learn More Industrial Cybersecurity Fraud Prevention Learn More Fraud Prevention KasperskyOS-based solutions Learn More KasperskyOS-based solutions Other solutions Kaspersky for Security Operations Center Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace Industries National Cybersecurity Learn More National Cybersecurity Industrial Cybersecurity Learn More Industrial Cybersecurity Finance Services Cybersecurity Learn More Finance Services Cybersecurity Healthcare Cybersecurity Learn More Healthcare Cybersecurity Transportation Cybersecurity Learn More Transportation Cybersecurity Retail Cybersecurity Learn More Retail Cybersecurity Other Industries Telecom Cybersecurity View all Products Kaspersky Next NEW! Learn More <figure><img alt="""" src=""https://media.kasperskydaily.com/wp-content/uploads/sites/92/2024/04/10052437/k_Next_RGB_black_icon.png""></figure>Kaspersky Next <small class=""label-inline red"">NEW!</small> Kaspersky XDR Learn More <span class=""surtitle"">Kaspersky</span>XDR Kaspersky Endpoint Security for Business Learn More <span class=""surtitle"">Kaspersky</span>Endpoint Security for Business Kaspersky EDR Expert Learn More <span class=""surtitle"">Kaspersky</span>EDR Expert Kaspersky EDR Optimum Learn More <span class=""surtitle"">Kaspersky</span>EDR Optimum Kaspersky Anti Targeted Attack Platform Learn More <span class=""surtitle"">Kaspersky</span>Anti Targeted Attack Platform Kaspersky Hybrid Cloud Security Learn More <span class=""surtitle"">Kaspersky</span>Hybrid Cloud Security Kaspersky SD-WAN Learn More <span class=""surtitle"">Kaspersky</span>SD-WAN Kaspersky Industrial CyberSecurity Learn More <span class=""surtitle"">Kaspersky</span>Industrial CyberSecurity Kaspersky Container Security Learn More <span class=""surtitle"">Kaspersky</span>Container Security Other Products Kaspersky Security for Internet Gateway Kaspersky Embedded Systems Security Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace Kaspersky Security for Mail Server View All Services Kaspersky Cybersecurity Services Learn More <span class=""surtitle"">Kaspersky</span>Cybersecurity Services Kaspersky Security Awareness Learn More <span class=""surtitle"">Kaspersky</span>Security Awareness Kaspersky Premium Support Learn More <span class=""surtitle"">Kaspersky</span>Premium Support Kaspersky Threat Intelligence Learn More <span class=""surtitle"">Kaspersky</span>Threat Intelligence Kaspersky Managed Detection and Response Learn More <span class=""surtitle"">Kaspersky</span>Managed Detection and Response Kaspersky Compromise Assessment Learn More <span class=""surtitle"">Kaspersky</span>Compromise Assessment Kaspersky SOC Consulting Learn More <span class=""surtitle"">Kaspersky</span>SOC Consulting Other Services Kaspersky Professional Services Kaspersky Incident Response Kaspersky Cybersecurity Training View All Resource Center Case Studies White Papers Datasheets Technologies MITRE ATT&CK About Us Transparency Corporate News Press Center Careers Sponsorship Policy Blog Contacts GDPR"
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,5,1,Internet of Things & Embedded Security Learn More Internet of Things & Embedded Security Industrial Cybersecurity Learn More Industrial Cybersecurity Fraud Prevention Learn More Fraud Prevention KasperskyOS-based solutions Learn More KasperskyOS-based solutions Other solutions Kaspersky for Security Operations Center Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,6,1,Internet of Things & Embedded Security Learn More Internet of Things & Embedded Security Industrial Cybersecurity Learn More Industrial Cybersecurity Fraud Prevention Learn More Fraud Prevention KasperskyOS-based solutions Learn More KasperskyOS-based solutions
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,7,1,Other solutions Kaspersky for Security Operations Center Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,8,1,National Cybersecurity Learn More National Cybersecurity Industrial Cybersecurity Learn More Industrial Cybersecurity Finance Services Cybersecurity Learn More Finance Services Cybersecurity Healthcare Cybersecurity Learn More Healthcare Cybersecurity Transportation Cybersecurity Learn More Transportation Cybersecurity Retail Cybersecurity Learn More Retail Cybersecurity Other Industries Telecom Cybersecurity View all
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,9,1,National Cybersecurity Learn More National Cybersecurity Industrial Cybersecurity Learn More Industrial Cybersecurity Finance Services Cybersecurity Learn More Finance Services Cybersecurity Healthcare Cybersecurity Learn More Healthcare Cybersecurity Transportation Cybersecurity Learn More Transportation Cybersecurity Retail Cybersecurity Learn More Retail Cybersecurity
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,10,1,Other Industries Telecom Cybersecurity View all
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,11,1,"Kaspersky Next NEW! Learn More <figure><img alt="""" src=""https://media.kasperskydaily.com/wp-content/uploads/sites/92/2024/04/10052437/k_Next_RGB_black_icon.png""></figure>Kaspersky Next <small class=""label-inline red"">NEW!</small> Kaspersky XDR Learn More <span class=""surtitle"">Kaspersky</span>XDR Kaspersky Endpoint Security for Business Learn More <span class=""surtitle"">Kaspersky</span>Endpoint Security for Business Kaspersky EDR Expert Learn More <span class=""surtitle"">Kaspersky</span>EDR Expert Kaspersky EDR Optimum Learn More <span class=""surtitle"">Kaspersky</span>EDR Optimum Kaspersky Anti Targeted Attack Platform Learn More <span class=""surtitle"">Kaspersky</span>Anti Targeted Attack Platform Kaspersky Hybrid Cloud Security Learn More <span class=""surtitle"">Kaspersky</span>Hybrid Cloud Security Kaspersky SD-WAN Learn More <span class=""surtitle"">Kaspersky</span>SD-WAN Kaspersky Industrial CyberSecurity Learn More <span class=""surtitle"">Kaspersky</span>Industrial CyberSecurity Kaspersky Container Security Learn More <span class=""surtitle"">Kaspersky</span>Container Security Other Products Kaspersky Security for Internet Gateway Kaspersky Embedded Systems Security Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace Kaspersky Security for Mail Server View All"
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,12,1,"Kaspersky Next NEW! Learn More <figure><img alt="""" src=""https://media.kasperskydaily.com/wp-content/uploads/sites/92/2024/04/10052437/k_Next_RGB_black_icon.png""></figure>Kaspersky Next <small class=""label-inline red"">NEW!</small> Kaspersky XDR Learn More <span class=""surtitle"">Kaspersky</span>XDR Kaspersky Endpoint Security for Business Learn More <span class=""surtitle"">Kaspersky</span>Endpoint Security for Business Kaspersky EDR Expert Learn More <span class=""surtitle"">Kaspersky</span>EDR Expert Kaspersky EDR Optimum Learn More <span class=""surtitle"">Kaspersky</span>EDR Optimum Kaspersky Anti Targeted Attack Platform Learn More <span class=""surtitle"">Kaspersky</span>Anti Targeted Attack Platform Kaspersky Hybrid Cloud Security Learn More <span class=""surtitle"">Kaspersky</span>Hybrid Cloud Security Kaspersky SD-WAN Learn More <span class=""surtitle"">Kaspersky</span>SD-WAN Kaspersky Industrial CyberSecurity Learn More <span class=""surtitle"">Kaspersky</span>Industrial CyberSecurity Kaspersky Container Security Learn More <span class=""surtitle"">Kaspersky</span>Container Security"
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,13,1,Other Products Kaspersky Security for Internet Gateway Kaspersky Embedded Systems Security Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace Kaspersky Security for Mail Server View All
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,14,1,"Kaspersky Cybersecurity Services Learn More <span class=""surtitle"">Kaspersky</span>Cybersecurity Services Kaspersky Security Awareness Learn More <span class=""surtitle"">Kaspersky</span>Security Awareness Kaspersky Premium Support Learn More <span class=""surtitle"">Kaspersky</span>Premium Support Kaspersky Threat Intelligence Learn More <span class=""surtitle"">Kaspersky</span>Threat Intelligence Kaspersky Managed Detection and Response Learn More <span class=""surtitle"">Kaspersky</span>Managed Detection and Response Kaspersky Compromise Assessment Learn More <span class=""surtitle"">Kaspersky</span>Compromise Assessment Kaspersky SOC Consulting Learn More <span class=""surtitle"">Kaspersky</span>SOC Consulting Other Services Kaspersky Professional Services Kaspersky Incident Response Kaspersky Cybersecurity Training View All"
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,15,1,"Kaspersky Cybersecurity Services Learn More <span class=""surtitle"">Kaspersky</span>Cybersecurity Services Kaspersky Security Awareness Learn More <span class=""surtitle"">Kaspersky</span>Security Awareness Kaspersky Premium Support Learn More <span class=""surtitle"">Kaspersky</span>Premium Support Kaspersky Threat Intelligence Learn More <span class=""surtitle"">Kaspersky</span>Threat Intelligence Kaspersky Managed Detection and Response Learn More <span class=""surtitle"">Kaspersky</span>Managed Detection and Response Kaspersky Compromise Assessment Learn More <span class=""surtitle"">Kaspersky</span>Compromise Assessment Kaspersky SOC Consulting Learn More <span class=""surtitle"">Kaspersky</span>SOC Consulting"
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,16,1,Other Services Kaspersky Professional Services Kaspersky Incident Response Kaspersky Cybersecurity Training View All
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,17,1,Case Studies White Papers Datasheets Technologies MITRE ATT&CK
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,18,1,Transparency Corporate News Press Center Careers Sponsorship Policy Blog Contacts
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,19,1,Dark mode off
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,19,2,Securelist menu
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,19,3,English Russian Spanish Brazil Existing Customers Personal My Kaspersky Renew your product Update your product Customer support Business KSOS portal Kaspersky Business Hub Technical Support Knowledge Base Renew License Home Products Trials&Update Resource Center Business Kaspersky Next Small Business (1-50 employees) Medium Business (51-999 employees) Enterprise (1000+ employees) Securelist Threats Financial threats Mobile threats Web threats Secure environment (IoT) Vulnerabilities and exploits Spam and Phishing Industrial threats Categories APT reports Incidents Research Malware reports Spam and phishing reports Publications Kaspersky Security Bulletin Archive All Tags APT Logbook Webinars Statistics Encyclopedia Threats descriptions KSB 2021 About Us Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts Partners Find a Partner Partner Program
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,20,1,Russian
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,20,2,Spanish
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,20,3,Brazil
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,21,1,Personal My Kaspersky Renew your product Update your product Customer support Business KSOS portal Kaspersky Business Hub Technical Support Knowledge Base Renew License
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,22,1,My Kaspersky Renew your product Update your product Customer support
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,23,1,KSOS portal Kaspersky Business Hub Technical Support Knowledge Base Renew License
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,24,1,Products Trials&Update Resource Center
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,25,1,Kaspersky Next Small Business (1-50 employees) Medium Business (51-999 employees) Enterprise (1000+ employees)
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,26,1,Financial threats Mobile threats Web threats Secure environment (IoT) Vulnerabilities and exploits Spam and Phishing Industrial threats
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,27,1,APT reports Incidents Research Malware reports Spam and phishing reports Publications Kaspersky Security Bulletin
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,28,1,Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,29,1,Find a Partner Partner Program
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,30,1,APT (Targeted attacks)
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,30,2,Secure environment (IoT)
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,30,3,Mobile threats
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,30,4,Financial threats
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,30,5,Spam and phishing
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,30,6,Industrial threats
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,30,7,Web threats
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,30,8,Vulnerabilities and exploits
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,30,9,All threats
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,31,1,APT reports
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,31,2,Malware descriptions
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,31,3,Security Bulletin
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,31,4,Malware reports
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,31,5,Spam and phishing reports
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,31,6,Security technologies
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,31,7,Research
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,31,8,Publications
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,31,9,All categories
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,32,1,Threat Response
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,32,2,All tags
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,32,3,Webinars
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,32,4,APT Logbook
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,32,5,Statistics
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,32,6,Encyclopedia
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,32,7,Threats descriptions
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,32,8,KSB 2026
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,32,9,Kaspersky ICS CERT
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,33,1,AMR
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,34,1,Quarterly figures
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,34,2,Ransomware Quarterly trends and highlights Threat actor disruption Vulnerabilities and attacks The most prolific groups Number of new ransomware variants Number of users attacked by ransomware Trojans TOP 10 countries and territories attacked by ransomware Trojans TOP 10 most common families of ransomware Trojans
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,34,3,Miners Number of new miner variants Number of users attacked by miners TOP 10 countries and territories attacked by miners
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,34,4,Attacks on macOS Quarterly highlights TOP 20 threats to macOS TOP 10 countries and territories by share of attacked users
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,34,5,IoT threat statistics TOP 10 threats delivered to IoT devices Attacks on IoT honeypots
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,34,6,Attacks via web resources TOP 10 countries and territories that served as sources of web-based attacks Countries and territories where users faced the greatest risk of online infection
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,34,7,Local threats Countries and territories where users faced the highest risk of local infection
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,35,1,Quarterly trends and highlights Threat actor disruption Vulnerabilities and attacks
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,35,2,The most prolific groups
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,35,3,Number of new ransomware variants
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,35,4,Number of users attacked by ransomware Trojans
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,35,5,TOP 10 countries and territories attacked by ransomware Trojans
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,35,6,TOP 10 most common families of ransomware Trojans
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,36,1,Threat actor disruption
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,36,2,Vulnerabilities and attacks
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,37,1,Number of new miner variants
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,37,2,Number of users attacked by miners
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,37,3,TOP 10 countries and territories attacked by miners
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,38,1,Quarterly highlights
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,38,2,TOP 20 threats to macOS
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,38,3,TOP 10 countries and territories by share of attacked users
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,39,1,TOP 10 threats delivered to IoT devices
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,39,2,Attacks on IoT honeypots
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,40,1,TOP 10 countries and territories that served as sources of web-based attacks
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,40,2,Countries and territories where users faced the greatest risk of online infection
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,41,1,Countries and territories where users faced the highest risk of local infection
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,42,1,AMR
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,43,1,Kaspersky products blocked nearly 400 million attacks that originated with various online resources.
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,43,2,Web Anti-Virus responded to 52 million unique links.
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,43,3,File Anti-Virus blocked more than 16 million malicious and potentially unwanted objects.
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,43,4,There were 2538 new ransomware variants discovered.
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,43,5,"More than 71,000 users experienced ransomware attacks."
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,43,6,15% of all ransomware victims whose data was published on threat actors’ data leak sites (DLS) were attacked by Qilin.
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,43,7,"More than 213,000 users were targeted by miners."
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,44,1,Linux
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,44,2,Microsoft Windows
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,44,3,Malware Statistics
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,44,4,Apple MacOS
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,44,5,Antivirus Technologies
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,44,6,Trojan
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,44,7,Internet of Things
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,44,8,Mirai
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,44,9,RaaS
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,44,10,Honeypot
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,44,11,Miner
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,44,12,Trojan-Spy
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,44,13,SSH
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,44,14,RAT
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,45,1,Quarterly figures
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,45,2,Ransomware Quarterly trends and highlights Threat actor disruption Vulnerabilities and attacks The most prolific groups Number of new ransomware variants Number of users attacked by ransomware Trojans TOP 10 countries and territories attacked by ransomware Trojans TOP 10 most common families of ransomware Trojans
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,45,3,Miners Number of new miner variants Number of users attacked by miners TOP 10 countries and territories attacked by miners
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,45,4,Attacks on macOS Quarterly highlights TOP 20 threats to macOS TOP 10 countries and territories by share of attacked users
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,45,5,IoT threat statistics TOP 10 threats delivered to IoT devices Attacks on IoT honeypots
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,45,6,Attacks via web resources TOP 10 countries and territories that served as sources of web-based attacks Countries and territories where users faced the greatest risk of online infection
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,45,7,Local threats Countries and territories where users faced the highest risk of local infection
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,46,1,Quarterly trends and highlights Threat actor disruption Vulnerabilities and attacks
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,46,2,The most prolific groups
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,46,3,Number of new ransomware variants
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,46,4,Number of users attacked by ransomware Trojans
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,46,5,TOP 10 countries and territories attacked by ransomware Trojans
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,46,6,TOP 10 most common families of ransomware Trojans
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,47,1,Threat actor disruption
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,47,2,Vulnerabilities and attacks
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,48,1,Number of new miner variants
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,48,2,Number of users attacked by miners
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,48,3,TOP 10 countries and territories attacked by miners
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,49,1,Quarterly highlights
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,49,2,TOP 20 threats to macOS
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,49,3,TOP 10 countries and territories by share of attacked users
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,50,1,TOP 10 threats delivered to IoT devices
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,50,2,Attacks on IoT honeypots
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,51,1,TOP 10 countries and territories that served as sources of web-based attacks
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,51,2,Countries and territories where users faced the greatest risk of online infection
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,52,1,Countries and territories where users faced the highest risk of local infection
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,53,1,Boris Larin
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,53,2,Denis Legezo
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,54,1,John Hultquist
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,54,2,Brian Bartholomew
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,54,3,Suguru Ishimaru
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,54,4,Vitaly Kamluk
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,54,5,Seongsu Park
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,54,6,Yusuke Niwa
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,54,7,Motohiko Sato
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,55,1,Marco Preuss
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,55,2,Denis Legezo
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,55,3,Costin Raiu
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,55,4,Kurt Baumgartner
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,55,5,Dan Demeter
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,55,6,Yaroslav Shmelev
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,56,1,Ivan Kwiatkowski
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,56,2,Maher Yamout
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,56,3,Noushin Shabab
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,56,4,Pierre Delcher
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,56,5,Félix Aime
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,56,6,Giampaolo Dedola
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,56,7,Santiago Pontiroli
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,57,1,Dmitry Bestuzhev
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,57,2,Costin Raiu
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,57,3,Pierre Delcher
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,57,4,Brian Bartholomew
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,57,5,Boris Larin
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,57,6,Ariel Jungheit
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,57,7,Fabio Assolini
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,58,1,Matvey Bukhtoyarov
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,58,2,Kaspersky Security Services
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,59,1,Dmitry Anikin
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,59,2,Denis Kulik
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,59,3,Kaspersky Security Services
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,60,1,Kaspersky
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,61,1,AMR
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,62,1,Joao Brandao
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,62,2,Kseniya Kudasheva
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,63,1,Anderson Gontijo
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,63,2,Hashim Geoffrey
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,63,3,Yuri Kharlamov
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,64,1,Roman Nazarov
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,64,2,Mateus Salgado
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,65,1,Igor Kuznetsov
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,65,2,Maria Stepina
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,66,1,APT (Targeted attacks)
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,66,2,Secure environment (IoT)
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,66,3,Mobile threats
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,66,4,Financial threats
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,66,5,Spam and phishing
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,66,6,Industrial threats
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,66,7,Web threats
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,66,8,Vulnerabilities and exploits
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,66,9,All threats
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,67,1,APT reports
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,67,2,Malware descriptions
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,67,3,Security Bulletin
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,67,4,Malware reports
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,67,5,Spam and phishing reports
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,67,6,Security technologies
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,67,7,Research
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,67,8,Publications
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,67,9,All categories
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,68,1,Threat Response
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,68,2,All tags
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,68,3,Webinars
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,68,4,APT Logbook
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,68,5,Statistics
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,68,6,Encyclopedia
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,68,7,Threats descriptions
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,68,8,KSB 2026
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,68,9,Kaspersky ICS CERT
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,69,1,Privacy Policy
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,69,2,Terms of use
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,69,3,License Agreement
+https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/,ul,69,4,Cookies

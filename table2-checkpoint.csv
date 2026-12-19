@@ -1,0 +1,1516 @@
+﻿source,has_percent,percent_values,content
+table_1.csv,False,,Country/territory* | %**
+table_1.csv,False,,1 | South Korea | 0.87
+table_1.csv,False,,2 | Pakistan | 0.76
+table_1.csv,False,,3 | China | 0.71
+table_1.csv,False,,4 | Libya | 0.49
+table_1.csv,False,,5 | Tajikistan | 0.46
+table_1.csv,False,,6 | Turkmenistan | 0.38
+table_1.csv,False,,7 | Cameroon | 0.38
+table_1.csv,False,,8 | Indonesia | 0.36
+table_1.csv,False,,9 | Bangladesh | 0.36
+table_1.csv,False,,10 | Mozambique | 0.34
+table_2.csv,False,,Name | Verdict | %*
+table_2.csv,False,,1 | (generic verdict) | Trojan-Ransom.Win32.Gen | 28.02
+table_2.csv,False,,2 | WannaCry | Trojan-Ransom.Win32.Wanna | 7.14
+table_2.csv,False,,3 | (generic verdict) | Trojan-Ransom.Win32.Crypren | 6.27
+table_2.csv,False,,4 | (generic verdict) | Trojan-Ransom.Win32.Agent | 4.89
+table_2.csv,False,,5 | (generic verdict) | Trojan-Ransom.Win32.Encoder | 4.65
+table_2.csv,False,,6 | (generic verdict) | Trojan-Ransom.Python.Agent | 3.07
+table_2.csv,False,,7 | (generic verdict) | Trojan-Ransom.Win32.Crypmod | 2.70
+table_2.csv,False,,8 | (generic verdict) | Trojan-Ransom.MSIL.Agent | 2.45
+table_2.csv,False,,9 | PolyRansom/VirLock | Virus.Win32.PolyRansom / Trojan-Ransom.Win32.PolyRansom | 2.31
+table_2.csv,False,,10 | (generic verdict) | Trojan-Ransom.Win32.Phny | 2.12
+table_3.csv,False,,Country/territory* | %**
+table_3.csv,False,,1 | Mali | 1.56
+table_3.csv,False,,2 | Senegal | 1.54
+table_3.csv,False,,3 | Tanzania | 1.32
+table_3.csv,False,,4 | Panama | 1.04
+table_3.csv,False,,5 | Bangladesh | 1.03
+table_3.csv,False,,6 | Ethiopia | 0.87
+table_3.csv,False,,7 | Costa Rica | 0.67
+table_3.csv,False,,8 | Bolivia | 0.67
+table_3.csv,False,,9 | Côte d’Ivoire | 0.65
+table_3.csv,False,,10 | Kazakhstan | 0.62
+table_4.csv,False,,Country/territory | %* Q1 2026 | %* Q2 2026
+table_4.csv,False,,Brazil | 1.13 | 1.13
+table_4.csv,False,,China | 1.04 | 1.28
+table_4.csv,False,,Hong Kong | 0.92 | 0.49
+table_4.csv,False,,Singapore | 0.85 | 0.19
+table_4.csv,False,,France | 0.62 | 1.18
+table_4.csv,False,,Mexico | 0.43 | 0.72
+table_4.csv,False,,India | 0.41 | 0.42
+table_4.csv,False,,Thailand | 0.40 | 0.24
+table_4.csv,False,,Germany | 0.33 | 0.71
+table_4.csv,False,,The Netherlands | 0.31 | 0.62
+table_5.csv,False,,Country/territory | Q1 2026 | Q2 2026
+table_5.csv,True,"17.57%, 21.18%",The Netherlands | 17.57% | 21.18%
+table_5.csv,True,"10.34%, 16.73%",Germany | 10.34% | 16.73%
+table_5.csv,True,"23.74%, 6.76%",United States | 23.74% | 6.76%
+table_5.csv,True,"1.10%, 5.50%",Bulgaria | 1.10% | 5.50%
+table_5.csv,True,"2.09%, 4.93%",Sweden | 2.09% | 4.93%
+table_5.csv,True,"6.34%, 4.67%",Panama | 6.34% | 4.67%
+table_5.csv,True,"0.16%, 4.62%",Luxembourg | 0.16% | 4.62%
+table_5.csv,True,"5.82%, 4.06%",Romania | 5.82% | 4.06%
+table_5.csv,True,"3.50%, 3.91%",Vietnam | 3.50% | 3.91%
+table_5.csv,True,"6.05%, 2.78%",India | 6.05% | 2.78%
+table_6.csv,False,,Country/territory | Q1 2026 | Q2 2026
+table_6.csv,True,"27.31%, 36.60%",Pakistan | 27.31% | 36.60%
+table_6.csv,True,"39.54%, 35.62%",China | 39.54% | 35.62%
+table_6.csv,True,"8.25%, 8.75%",Russian Federation | 8.25% | 8.75%
+table_6.csv,True,"4.66%, 4.19%",India | 4.66% | 4.19%
+table_6.csv,True,"3.30%, 3.34%",Brazil | 3.30% | 3.34%
+table_6.csv,True,"0.45%, 3.03%",United States | 0.45% | 3.03%
+table_6.csv,True,"6.71%, 1.52%",Indonesia | 6.71% | 1.52%
+table_6.csv,True,"0.36%, 0.95%",Philippines | 0.36% | 0.95%
+table_6.csv,True,"0.17%, 0.84%",France | 0.17% | 0.84%
+table_6.csv,True,"0.55%, 0.66%",Thailand | 0.55% | 0.66%
+table_7.csv,False,,Country/territory* | %**
+table_7.csv,False,,1 | Bangladesh | 11.71
+table_7.csv,False,,2 | India | 7.40
+table_7.csv,False,,3 | Tajikistan | 7.13
+table_7.csv,False,,4 | Venezuela | 7.05
+table_7.csv,False,,5 | New Zealand | 6.58
+table_7.csv,False,,6 | Vietnam | 6.34
+table_7.csv,False,,7 | Taiwan | 6.28
+table_7.csv,False,,8 | Belgium | 6.24
+table_7.csv,False,,9 | France | 5.97
+table_7.csv,False,,10 | Hungary | 5.92
+table_7.csv,False,,11 | Nepal | 5.91
+table_7.csv,False,,12 | Portugal | 5.86
+table_7.csv,False,,13 | Italy | 5.77
+table_7.csv,False,,14 | Costa Rica | 5.72
+table_7.csv,False,,15 | Canada | 5.65
+table_7.csv,False,,16 | Qatar | 5.61
+table_7.csv,False,,17 | Dominican Republic | 5.52
+table_7.csv,False,,18 | Palestine | 5.48
+table_7.csv,False,,19 | Greece | 5.47
+table_7.csv,False,,20 | UAE | 5.43
+table_8.csv,False,,Country/territory* | %**
+table_8.csv,False,,1 | Turkmenistan | 46.38
+table_8.csv,False,,2 | Cuba | 29.70
+table_8.csv,False,,3 | Tajikistan | 28.46
+table_8.csv,False,,4 | Afghanistan | 28.19
+table_8.csv,False,,5 | Yemen | 27.85
+table_8.csv,False,,6 | Burundi | 26.82
+table_8.csv,False,,7 | Mozambique | 25.01
+table_8.csv,False,,8 | Republic of the Congo | 24.88
+table_8.csv,False,,9 | Syria | 23.17
+table_8.csv,False,,10 | Uzbekistan | 22.49
+table_8.csv,False,,11 | China | 21.92
+table_8.csv,False,,12 | Nicaragua | 21.60
+table_8.csv,False,,13 | Cameroon | 21.47
+table_8.csv,False,,14 | Bangladesh | 20.43
+table_8.csv,False,,15 | Democratic Republic of the Congo | 20.25
+table_8.csv,False,,16 | Algeria | 19.78
+table_8.csv,False,,17 | Uganda | 19.48
+table_8.csv,False,,18 | Ethiopia | 18.57
+table_8.csv,False,,19 | Tanzania | 18.54
+table_8.csv,False,,20 | Mali | 18.53
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 1 | 1 |  | Country/territory* | %**
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 1 | 2 | 1 | South Korea | 0.87
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 1 | 3 | 2 | Pakistan | 0.76
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 1 | 4 | 3 | China | 0.71
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 1 | 5 | 4 | Libya | 0.49
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 1 | 6 | 5 | Tajikistan | 0.46
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 1 | 7 | 6 | Turkmenistan | 0.38
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 1 | 8 | 7 | Cameroon | 0.38
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 1 | 9 | 8 | Indonesia | 0.36
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 1 | 10 | 9 | Bangladesh | 0.36
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 1 | 11 | 10 | Mozambique | 0.34
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 2 | 1 |  | Name | Verdict | %*
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 2 | 2 | 1 | (generic verdict) | Trojan-Ransom.Win32.Gen | 28.02
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 2 | 3 | 2 | WannaCry | Trojan-Ransom.Win32.Wanna | 7.14
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 2 | 4 | 3 | (generic verdict) | Trojan-Ransom.Win32.Crypren | 6.27
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 2 | 5 | 4 | (generic verdict) | Trojan-Ransom.Win32.Agent | 4.89
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 2 | 6 | 5 | (generic verdict) | Trojan-Ransom.Win32.Encoder | 4.65
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 2 | 7 | 6 | (generic verdict) | Trojan-Ransom.Python.Agent | 3.07
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 2 | 8 | 7 | (generic verdict) | Trojan-Ransom.Win32.Crypmod | 2.70
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 2 | 9 | 8 | (generic verdict) | Trojan-Ransom.MSIL.Agent | 2.45
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 2 | 10 | 9 | PolyRansom/VirLock | Virus.Win32.PolyRansom / Trojan-Ransom.Win32.PolyRansom | 2.31
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 2 | 11 | 10 | (generic verdict) | Trojan-Ransom.Win32.Phny | 2.12
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 3 | 1 |  | Country/territory* | %**
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 3 | 2 | 1 | Mali | 1.56
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 3 | 3 | 2 | Senegal | 1.54
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 3 | 4 | 3 | Tanzania | 1.32
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 3 | 5 | 4 | Panama | 1.04
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 3 | 6 | 5 | Bangladesh | 1.03
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 3 | 7 | 6 | Ethiopia | 0.87
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 3 | 8 | 7 | Costa Rica | 0.67
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 3 | 9 | 8 | Bolivia | 0.67
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 3 | 10 | 9 | Côte d’Ivoire | 0.65
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 3 | 11 | 10 | Kazakhstan | 0.62
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 4 | 1 | Country/territory | %* Q1 2026 | %* Q2 2026
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 4 | 2 | Brazil | 1.13 | 1.13
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 4 | 3 | China | 1.04 | 1.28
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 4 | 4 | Hong Kong | 0.92 | 0.49
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 4 | 5 | Singapore | 0.85 | 0.19
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 4 | 6 | France | 0.62 | 1.18
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 4 | 7 | Mexico | 0.43 | 0.72
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 4 | 8 | India | 0.41 | 0.42
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 4 | 9 | Thailand | 0.40 | 0.24
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 4 | 10 | Germany | 0.33 | 0.71
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 4 | 11 | The Netherlands | 0.31 | 0.62
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 5 | 1 | Country/territory | Q1 2026 | Q2 2026
+ROWS.csv,True,"17.57%, 21.18%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 5 | 2 | The Netherlands | 17.57% | 21.18%
+ROWS.csv,True,"10.34%, 16.73%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 5 | 3 | Germany | 10.34% | 16.73%
+ROWS.csv,True,"23.74%, 6.76%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 5 | 4 | United States | 23.74% | 6.76%
+ROWS.csv,True,"1.10%, 5.50%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 5 | 5 | Bulgaria | 1.10% | 5.50%
+ROWS.csv,True,"2.09%, 4.93%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 5 | 6 | Sweden | 2.09% | 4.93%
+ROWS.csv,True,"6.34%, 4.67%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 5 | 7 | Panama | 6.34% | 4.67%
+ROWS.csv,True,"0.16%, 4.62%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 5 | 8 | Luxembourg | 0.16% | 4.62%
+ROWS.csv,True,"5.82%, 4.06%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 5 | 9 | Romania | 5.82% | 4.06%
+ROWS.csv,True,"3.50%, 3.91%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 5 | 10 | Vietnam | 3.50% | 3.91%
+ROWS.csv,True,"6.05%, 2.78%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 5 | 11 | India | 6.05% | 2.78%
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 6 | 1 | Country/territory | Q1 2026 | Q2 2026
+ROWS.csv,True,"27.31%, 36.60%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 6 | 2 | Pakistan | 27.31% | 36.60%
+ROWS.csv,True,"39.54%, 35.62%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 6 | 3 | China | 39.54% | 35.62%
+ROWS.csv,True,"8.25%, 8.75%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 6 | 4 | Russian Federation | 8.25% | 8.75%
+ROWS.csv,True,"4.66%, 4.19%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 6 | 5 | India | 4.66% | 4.19%
+ROWS.csv,True,"3.30%, 3.34%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 6 | 6 | Brazil | 3.30% | 3.34%
+ROWS.csv,True,"0.45%, 3.03%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 6 | 7 | United States | 0.45% | 3.03%
+ROWS.csv,True,"6.71%, 1.52%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 6 | 8 | Indonesia | 6.71% | 1.52%
+ROWS.csv,True,"0.36%, 0.95%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 6 | 9 | Philippines | 0.36% | 0.95%
+ROWS.csv,True,"0.17%, 0.84%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 6 | 10 | France | 0.17% | 0.84%
+ROWS.csv,True,"0.55%, 0.66%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 6 | 11 | Thailand | 0.55% | 0.66%
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 7 | 1 |  | Country/territory* | %**
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 7 | 2 | 1 | Bangladesh | 11.71
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 7 | 3 | 2 | India | 7.40
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 7 | 4 | 3 | Tajikistan | 7.13
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 7 | 5 | 4 | Venezuela | 7.05
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 7 | 6 | 5 | New Zealand | 6.58
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 7 | 7 | 6 | Vietnam | 6.34
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 7 | 8 | 7 | Taiwan | 6.28
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 7 | 9 | 8 | Belgium | 6.24
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 7 | 10 | 9 | France | 5.97
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 7 | 11 | 10 | Hungary | 5.92
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 7 | 12 | 11 | Nepal | 5.91
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 7 | 13 | 12 | Portugal | 5.86
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 7 | 14 | 13 | Italy | 5.77
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 7 | 15 | 14 | Costa Rica | 5.72
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 7 | 16 | 15 | Canada | 5.65
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 7 | 17 | 16 | Qatar | 5.61
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 7 | 18 | 17 | Dominican Republic | 5.52
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 7 | 19 | 18 | Palestine | 5.48
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 7 | 20 | 19 | Greece | 5.47
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 7 | 21 | 20 | UAE | 5.43
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 8 | 1 |  | Country/territory* | %**
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 8 | 2 | 1 | Turkmenistan | 46.38
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 8 | 3 | 2 | Cuba | 29.70
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 8 | 4 | 3 | Tajikistan | 28.46
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 8 | 5 | 4 | Afghanistan | 28.19
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 8 | 6 | 5 | Yemen | 27.85
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 8 | 7 | 6 | Burundi | 26.82
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 8 | 8 | 7 | Mozambique | 25.01
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 8 | 9 | 8 | Republic of the Congo | 24.88
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 8 | 10 | 9 | Syria | 23.17
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 8 | 11 | 10 | Uzbekistan | 22.49
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 8 | 12 | 11 | China | 21.92
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 8 | 13 | 12 | Nicaragua | 21.60
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 8 | 14 | 13 | Cameroon | 21.47
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 8 | 15 | 14 | Bangladesh | 20.43
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 8 | 16 | 15 | Democratic Republic of the Congo | 20.25
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 8 | 17 | 16 | Algeria | 19.78
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 8 | 18 | 17 | Uganda | 19.48
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 8 | 19 | 18 | Ethiopia | 18.57
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 8 | 20 | 19 | Tanzania | 18.54
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 8 | 21 | 20 | Mali | 18.53
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 1 | 1 | Home Products
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 1 | 2 | Small Business 1-50 employees
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 1 | 3 | Medium Business 51-999 employees
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 1 | 4 | Enterprise 1000+ employees
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 2 | 1 | CompanyAccount Get In Touch Dark mode off English Russian Spanish Brazil
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 3 | 1 | Russian
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 3 | 2 | Spanish
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 3 | 3 | Brazil
+ROWS.csv,False,,"https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 4 | 1 | Solutions Internet of Things & Embedded Security Learn More Internet of Things & Embedded Security Industrial Cybersecurity Learn More Industrial Cybersecurity Fraud Prevention Learn More Fraud Prevention KasperskyOS-based solutions Learn More KasperskyOS-based solutions Other solutions Kaspersky for Security Operations Center Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace Industries National Cybersecurity Learn More National Cybersecurity Industrial Cybersecurity Learn More Industrial Cybersecurity Finance Services Cybersecurity Learn More Finance Services Cybersecurity Healthcare Cybersecurity Learn More Healthcare Cybersecurity Transportation Cybersecurity Learn More Transportation Cybersecurity Retail Cybersecurity Learn More Retail Cybersecurity Other Industries Telecom Cybersecurity View all Products Kaspersky Next NEW! Learn More <figure><img alt="""" src=""https://media.kasperskydaily.com/wp-content/uploads/sites/92/2024/04/10052437/k_Next_RGB_black_icon.png""></figure>Kaspersky Next <small class=""label-inline red"">NEW!</small> Kaspersky XDR Learn More <span class=""surtitle"">Kaspersky</span>XDR Kaspersky Endpoint Security for Business Learn More <span class=""surtitle"">Kaspersky</span>Endpoint Security for Business Kaspersky EDR Expert Learn More <span class=""surtitle"">Kaspersky</span>EDR Expert Kaspersky EDR Optimum Learn More <span class=""surtitle"">Kaspersky</span>EDR Optimum Kaspersky Anti Targeted Attack Platform Learn More <span class=""surtitle"">Kaspersky</span>Anti Targeted Attack Platform Kaspersky Hybrid Cloud Security Learn More <span class=""surtitle"">Kaspersky</span>Hybrid Cloud Security Kaspersky SD-WAN Learn More <span class=""surtitle"">Kaspersky</span>SD-WAN Kaspersky Industrial CyberSecurity Learn More <span class=""surtitle"">Kaspersky</span>Industrial CyberSecurity Kaspersky Container Security Learn More <span class=""surtitle"">Kaspersky</span>Container Security Other Products Kaspersky Security for Internet Gateway Kaspersky Embedded Systems Security Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace Kaspersky Security for Mail Server View All Services Kaspersky Cybersecurity Services Learn More <span class=""surtitle"">Kaspersky</span>Cybersecurity Services Kaspersky Security Awareness Learn More <span class=""surtitle"">Kaspersky</span>Security Awareness Kaspersky Premium Support Learn More <span class=""surtitle"">Kaspersky</span>Premium Support Kaspersky Threat Intelligence Learn More <span class=""surtitle"">Kaspersky</span>Threat Intelligence Kaspersky Managed Detection and Response Learn More <span class=""surtitle"">Kaspersky</span>Managed Detection and Response Kaspersky Compromise Assessment Learn More <span class=""surtitle"">Kaspersky</span>Compromise Assessment Kaspersky SOC Consulting Learn More <span class=""surtitle"">Kaspersky</span>SOC Consulting Other Services Kaspersky Professional Services Kaspersky Incident Response Kaspersky Cybersecurity Training View All Resource Center Case Studies White Papers Datasheets Technologies MITRE ATT&CK About Us Transparency Corporate News Press Center Careers Sponsorship Policy Blog Contacts GDPR"
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 5 | 1 | Internet of Things & Embedded Security Learn More Internet of Things & Embedded Security Industrial Cybersecurity Learn More Industrial Cybersecurity Fraud Prevention Learn More Fraud Prevention KasperskyOS-based solutions Learn More KasperskyOS-based solutions Other solutions Kaspersky for Security Operations Center Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 6 | 1 | Internet of Things & Embedded Security Learn More Internet of Things & Embedded Security Industrial Cybersecurity Learn More Industrial Cybersecurity Fraud Prevention Learn More Fraud Prevention KasperskyOS-based solutions Learn More KasperskyOS-based solutions
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 7 | 1 | Other solutions Kaspersky for Security Operations Center Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 8 | 1 | National Cybersecurity Learn More National Cybersecurity Industrial Cybersecurity Learn More Industrial Cybersecurity Finance Services Cybersecurity Learn More Finance Services Cybersecurity Healthcare Cybersecurity Learn More Healthcare Cybersecurity Transportation Cybersecurity Learn More Transportation Cybersecurity Retail Cybersecurity Learn More Retail Cybersecurity Other Industries Telecom Cybersecurity View all
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 9 | 1 | National Cybersecurity Learn More National Cybersecurity Industrial Cybersecurity Learn More Industrial Cybersecurity Finance Services Cybersecurity Learn More Finance Services Cybersecurity Healthcare Cybersecurity Learn More Healthcare Cybersecurity Transportation Cybersecurity Learn More Transportation Cybersecurity Retail Cybersecurity Learn More Retail Cybersecurity
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 10 | 1 | Other Industries Telecom Cybersecurity View all
+ROWS.csv,False,,"https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 11 | 1 | Kaspersky Next NEW! Learn More <figure><img alt="""" src=""https://media.kasperskydaily.com/wp-content/uploads/sites/92/2024/04/10052437/k_Next_RGB_black_icon.png""></figure>Kaspersky Next <small class=""label-inline red"">NEW!</small> Kaspersky XDR Learn More <span class=""surtitle"">Kaspersky</span>XDR Kaspersky Endpoint Security for Business Learn More <span class=""surtitle"">Kaspersky</span>Endpoint Security for Business Kaspersky EDR Expert Learn More <span class=""surtitle"">Kaspersky</span>EDR Expert Kaspersky EDR Optimum Learn More <span class=""surtitle"">Kaspersky</span>EDR Optimum Kaspersky Anti Targeted Attack Platform Learn More <span class=""surtitle"">Kaspersky</span>Anti Targeted Attack Platform Kaspersky Hybrid Cloud Security Learn More <span class=""surtitle"">Kaspersky</span>Hybrid Cloud Security Kaspersky SD-WAN Learn More <span class=""surtitle"">Kaspersky</span>SD-WAN Kaspersky Industrial CyberSecurity Learn More <span class=""surtitle"">Kaspersky</span>Industrial CyberSecurity Kaspersky Container Security Learn More <span class=""surtitle"">Kaspersky</span>Container Security Other Products Kaspersky Security for Internet Gateway Kaspersky Embedded Systems Security Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace Kaspersky Security for Mail Server View All"
+ROWS.csv,False,,"https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 12 | 1 | Kaspersky Next NEW! Learn More <figure><img alt="""" src=""https://media.kasperskydaily.com/wp-content/uploads/sites/92/2024/04/10052437/k_Next_RGB_black_icon.png""></figure>Kaspersky Next <small class=""label-inline red"">NEW!</small> Kaspersky XDR Learn More <span class=""surtitle"">Kaspersky</span>XDR Kaspersky Endpoint Security for Business Learn More <span class=""surtitle"">Kaspersky</span>Endpoint Security for Business Kaspersky EDR Expert Learn More <span class=""surtitle"">Kaspersky</span>EDR Expert Kaspersky EDR Optimum Learn More <span class=""surtitle"">Kaspersky</span>EDR Optimum Kaspersky Anti Targeted Attack Platform Learn More <span class=""surtitle"">Kaspersky</span>Anti Targeted Attack Platform Kaspersky Hybrid Cloud Security Learn More <span class=""surtitle"">Kaspersky</span>Hybrid Cloud Security Kaspersky SD-WAN Learn More <span class=""surtitle"">Kaspersky</span>SD-WAN Kaspersky Industrial CyberSecurity Learn More <span class=""surtitle"">Kaspersky</span>Industrial CyberSecurity Kaspersky Container Security Learn More <span class=""surtitle"">Kaspersky</span>Container Security"
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 13 | 1 | Other Products Kaspersky Security for Internet Gateway Kaspersky Embedded Systems Security Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace Kaspersky Security for Mail Server View All
+ROWS.csv,False,,"https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 14 | 1 | Kaspersky Cybersecurity Services Learn More <span class=""surtitle"">Kaspersky</span>Cybersecurity Services Kaspersky Security Awareness Learn More <span class=""surtitle"">Kaspersky</span>Security Awareness Kaspersky Premium Support Learn More <span class=""surtitle"">Kaspersky</span>Premium Support Kaspersky Threat Intelligence Learn More <span class=""surtitle"">Kaspersky</span>Threat Intelligence Kaspersky Managed Detection and Response Learn More <span class=""surtitle"">Kaspersky</span>Managed Detection and Response Kaspersky Compromise Assessment Learn More <span class=""surtitle"">Kaspersky</span>Compromise Assessment Kaspersky SOC Consulting Learn More <span class=""surtitle"">Kaspersky</span>SOC Consulting Other Services Kaspersky Professional Services Kaspersky Incident Response Kaspersky Cybersecurity Training View All"
+ROWS.csv,False,,"https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 15 | 1 | Kaspersky Cybersecurity Services Learn More <span class=""surtitle"">Kaspersky</span>Cybersecurity Services Kaspersky Security Awareness Learn More <span class=""surtitle"">Kaspersky</span>Security Awareness Kaspersky Premium Support Learn More <span class=""surtitle"">Kaspersky</span>Premium Support Kaspersky Threat Intelligence Learn More <span class=""surtitle"">Kaspersky</span>Threat Intelligence Kaspersky Managed Detection and Response Learn More <span class=""surtitle"">Kaspersky</span>Managed Detection and Response Kaspersky Compromise Assessment Learn More <span class=""surtitle"">Kaspersky</span>Compromise Assessment Kaspersky SOC Consulting Learn More <span class=""surtitle"">Kaspersky</span>SOC Consulting"
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 16 | 1 | Other Services Kaspersky Professional Services Kaspersky Incident Response Kaspersky Cybersecurity Training View All
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 17 | 1 | Case Studies White Papers Datasheets Technologies MITRE ATT&CK
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 18 | 1 | Transparency Corporate News Press Center Careers Sponsorship Policy Blog Contacts
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 19 | 1 | Dark mode off
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 19 | 2 | Securelist menu
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 19 | 3 | English Russian Spanish Brazil Existing Customers Personal My Kaspersky Renew your product Update your product Customer support Business KSOS portal Kaspersky Business Hub Technical Support Knowledge Base Renew License Home Products Trials&Update Resource Center Business Kaspersky Next Small Business (1-50 employees) Medium Business (51-999 employees) Enterprise (1000+ employees) Securelist Threats Financial threats Mobile threats Web threats Secure environment (IoT) Vulnerabilities and exploits Spam and Phishing Industrial threats Categories APT reports Incidents Research Malware reports Spam and phishing reports Publications Kaspersky Security Bulletin Archive All Tags APT Logbook Webinars Statistics Encyclopedia Threats descriptions KSB 2021 About Us Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts Partners Find a Partner Partner Program
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 20 | 1 | Russian
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 20 | 2 | Spanish
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 20 | 3 | Brazil
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 21 | 1 | Personal My Kaspersky Renew your product Update your product Customer support Business KSOS portal Kaspersky Business Hub Technical Support Knowledge Base Renew License
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 22 | 1 | My Kaspersky Renew your product Update your product Customer support
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 23 | 1 | KSOS portal Kaspersky Business Hub Technical Support Knowledge Base Renew License
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 24 | 1 | Products Trials&Update Resource Center
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 25 | 1 | Kaspersky Next Small Business (1-50 employees) Medium Business (51-999 employees) Enterprise (1000+ employees)
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 26 | 1 | Financial threats Mobile threats Web threats Secure environment (IoT) Vulnerabilities and exploits Spam and Phishing Industrial threats
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 27 | 1 | APT reports Incidents Research Malware reports Spam and phishing reports Publications Kaspersky Security Bulletin
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 28 | 1 | Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 29 | 1 | Find a Partner Partner Program
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 30 | 1 | APT (Targeted attacks)
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 30 | 2 | Secure environment (IoT)
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 30 | 3 | Mobile threats
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 30 | 4 | Financial threats
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 30 | 5 | Spam and phishing
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 30 | 6 | Industrial threats
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 30 | 7 | Web threats
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 30 | 8 | Vulnerabilities and exploits
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 30 | 9 | All threats
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 31 | 1 | APT reports
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 31 | 2 | Malware descriptions
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 31 | 3 | Security Bulletin
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 31 | 4 | Malware reports
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 31 | 5 | Spam and phishing reports
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 31 | 6 | Security technologies
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 31 | 7 | Research
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 31 | 8 | Publications
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 31 | 9 | All categories
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 32 | 1 | Threat Response
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 32 | 2 | All tags
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 32 | 3 | Webinars
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 32 | 4 | APT Logbook
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 32 | 5 | Statistics
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 32 | 6 | Encyclopedia
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 32 | 7 | Threats descriptions
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 32 | 8 | KSB 2026
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 32 | 9 | Kaspersky ICS CERT
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 33 | 1 | AMR
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 34 | 1 | Quarterly figures
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 34 | 2 | Ransomware Quarterly trends and highlights Threat actor disruption Vulnerabilities and attacks The most prolific groups Number of new ransomware variants Number of users attacked by ransomware Trojans TOP 10 countries and territories attacked by ransomware Trojans TOP 10 most common families of ransomware Trojans
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 34 | 3 | Miners Number of new miner variants Number of users attacked by miners TOP 10 countries and territories attacked by miners
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 34 | 4 | Attacks on macOS Quarterly highlights TOP 20 threats to macOS TOP 10 countries and territories by share of attacked users
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 34 | 5 | IoT threat statistics TOP 10 threats delivered to IoT devices Attacks on IoT honeypots
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 34 | 6 | Attacks via web resources TOP 10 countries and territories that served as sources of web-based attacks Countries and territories where users faced the greatest risk of online infection
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 34 | 7 | Local threats Countries and territories where users faced the highest risk of local infection
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 35 | 1 | Quarterly trends and highlights Threat actor disruption Vulnerabilities and attacks
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 35 | 2 | The most prolific groups
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 35 | 3 | Number of new ransomware variants
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 35 | 4 | Number of users attacked by ransomware Trojans
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 35 | 5 | TOP 10 countries and territories attacked by ransomware Trojans
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 35 | 6 | TOP 10 most common families of ransomware Trojans
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 36 | 1 | Threat actor disruption
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 36 | 2 | Vulnerabilities and attacks
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 37 | 1 | Number of new miner variants
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 37 | 2 | Number of users attacked by miners
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 37 | 3 | TOP 10 countries and territories attacked by miners
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 38 | 1 | Quarterly highlights
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 38 | 2 | TOP 20 threats to macOS
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 38 | 3 | TOP 10 countries and territories by share of attacked users
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 39 | 1 | TOP 10 threats delivered to IoT devices
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 39 | 2 | Attacks on IoT honeypots
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 40 | 1 | TOP 10 countries and territories that served as sources of web-based attacks
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 40 | 2 | Countries and territories where users faced the greatest risk of online infection
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 41 | 1 | Countries and territories where users faced the highest risk of local infection
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 42 | 1 | AMR
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 43 | 1 | Kaspersky products blocked nearly 400 million attacks that originated with various online resources.
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 43 | 2 | Web Anti-Virus responded to 52 million unique links.
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 43 | 3 | File Anti-Virus blocked more than 16 million malicious and potentially unwanted objects.
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 43 | 4 | There were 2538 new ransomware variants discovered.
+ROWS.csv,False,,"https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 43 | 5 | More than 71,000 users experienced ransomware attacks."
+ROWS.csv,True,15%,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 43 | 6 | 15% of all ransomware victims whose data was published on threat actors’ data leak sites (DLS) were attacked by Qilin.
+ROWS.csv,False,,"https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 43 | 7 | More than 213,000 users were targeted by miners."
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 44 | 1 | Linux
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 44 | 2 | Microsoft Windows
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 44 | 3 | Malware Statistics
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 44 | 4 | Apple MacOS
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 44 | 5 | Antivirus Technologies
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 44 | 6 | Trojan
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 44 | 7 | Internet of Things
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 44 | 8 | Mirai
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 44 | 9 | RaaS
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 44 | 10 | Honeypot
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 44 | 11 | Miner
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 44 | 12 | Trojan-Spy
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 44 | 13 | SSH
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 44 | 14 | RAT
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 45 | 1 | Quarterly figures
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 45 | 2 | Ransomware Quarterly trends and highlights Threat actor disruption Vulnerabilities and attacks The most prolific groups Number of new ransomware variants Number of users attacked by ransomware Trojans TOP 10 countries and territories attacked by ransomware Trojans TOP 10 most common families of ransomware Trojans
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 45 | 3 | Miners Number of new miner variants Number of users attacked by miners TOP 10 countries and territories attacked by miners
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 45 | 4 | Attacks on macOS Quarterly highlights TOP 20 threats to macOS TOP 10 countries and territories by share of attacked users
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 45 | 5 | IoT threat statistics TOP 10 threats delivered to IoT devices Attacks on IoT honeypots
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 45 | 6 | Attacks via web resources TOP 10 countries and territories that served as sources of web-based attacks Countries and territories where users faced the greatest risk of online infection
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 45 | 7 | Local threats Countries and territories where users faced the highest risk of local infection
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 46 | 1 | Quarterly trends and highlights Threat actor disruption Vulnerabilities and attacks
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 46 | 2 | The most prolific groups
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 46 | 3 | Number of new ransomware variants
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 46 | 4 | Number of users attacked by ransomware Trojans
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 46 | 5 | TOP 10 countries and territories attacked by ransomware Trojans
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 46 | 6 | TOP 10 most common families of ransomware Trojans
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 47 | 1 | Threat actor disruption
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 47 | 2 | Vulnerabilities and attacks
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 48 | 1 | Number of new miner variants
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 48 | 2 | Number of users attacked by miners
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 48 | 3 | TOP 10 countries and territories attacked by miners
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 49 | 1 | Quarterly highlights
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 49 | 2 | TOP 20 threats to macOS
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 49 | 3 | TOP 10 countries and territories by share of attacked users
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 50 | 1 | TOP 10 threats delivered to IoT devices
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 50 | 2 | Attacks on IoT honeypots
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 51 | 1 | TOP 10 countries and territories that served as sources of web-based attacks
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 51 | 2 | Countries and territories where users faced the greatest risk of online infection
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 52 | 1 | Countries and territories where users faced the highest risk of local infection
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 53 | 1 | Boris Larin
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 53 | 2 | Denis Legezo
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 54 | 1 | John Hultquist
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 54 | 2 | Brian Bartholomew
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 54 | 3 | Suguru Ishimaru
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 54 | 4 | Vitaly Kamluk
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 54 | 5 | Seongsu Park
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 54 | 6 | Yusuke Niwa
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 54 | 7 | Motohiko Sato
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 55 | 1 | Marco Preuss
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 55 | 2 | Denis Legezo
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 55 | 3 | Costin Raiu
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 55 | 4 | Kurt Baumgartner
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 55 | 5 | Dan Demeter
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 55 | 6 | Yaroslav Shmelev
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 56 | 1 | Ivan Kwiatkowski
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 56 | 2 | Maher Yamout
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 56 | 3 | Noushin Shabab
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 56 | 4 | Pierre Delcher
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 56 | 5 | Félix Aime
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 56 | 6 | Giampaolo Dedola
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 56 | 7 | Santiago Pontiroli
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 57 | 1 | Dmitry Bestuzhev
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 57 | 2 | Costin Raiu
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 57 | 3 | Pierre Delcher
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 57 | 4 | Brian Bartholomew
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 57 | 5 | Boris Larin
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 57 | 6 | Ariel Jungheit
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 57 | 7 | Fabio Assolini
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 58 | 1 | Matvey Bukhtoyarov
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 58 | 2 | Kaspersky Security Services
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 59 | 1 | Dmitry Anikin
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 59 | 2 | Denis Kulik
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 59 | 3 | Kaspersky Security Services
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 60 | 1 | Kaspersky
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 61 | 1 | AMR
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 62 | 1 | Joao Brandao
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 62 | 2 | Kseniya Kudasheva
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 63 | 1 | Anderson Gontijo
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 63 | 2 | Hashim Geoffrey
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 63 | 3 | Yuri Kharlamov
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 64 | 1 | Roman Nazarov
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 64 | 2 | Mateus Salgado
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 65 | 1 | Igor Kuznetsov
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 65 | 2 | Maria Stepina
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 66 | 1 | APT (Targeted attacks)
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 66 | 2 | Secure environment (IoT)
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 66 | 3 | Mobile threats
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 66 | 4 | Financial threats
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 66 | 5 | Spam and phishing
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 66 | 6 | Industrial threats
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 66 | 7 | Web threats
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 66 | 8 | Vulnerabilities and exploits
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 66 | 9 | All threats
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 67 | 1 | APT reports
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 67 | 2 | Malware descriptions
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 67 | 3 | Security Bulletin
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 67 | 4 | Malware reports
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 67 | 5 | Spam and phishing reports
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 67 | 6 | Security technologies
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 67 | 7 | Research
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 67 | 8 | Publications
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 67 | 9 | All categories
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 68 | 1 | Threat Response
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 68 | 2 | All tags
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 68 | 3 | Webinars
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 68 | 4 | APT Logbook
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 68 | 5 | Statistics
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 68 | 6 | Encyclopedia
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 68 | 7 | Threats descriptions
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 68 | 8 | KSB 2026
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 68 | 9 | Kaspersky ICS CERT
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 69 | 1 | Privacy Policy
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 69 | 2 | Terms of use
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 69 | 3 | License Agreement
+ROWS.csv,False,,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 69 | 4 | Cookies
+BLOCK.csv,False,,Solutions for:
+BLOCK.csv,False,,Home Products
+BLOCK.csv,False,,Small Business 1-50 employees
+BLOCK.csv,False,,Medium Business 51-999 employees
+BLOCK.csv,False,,Enterprise 1000+ employees
+BLOCK.csv,False,,by Kaspersky
+BLOCK.csv,False,,CompanyAccount Get In Touch Dark mode off English Russian Spanish Brazil
+BLOCK.csv,False,,CompanyAccount
+BLOCK.csv,False,,Get In Touch Dark mode off English Russian Spanish Brazil
+BLOCK.csv,False,,Get In Touch
+BLOCK.csv,False,,Dark mode off English Russian Spanish Brazil
+BLOCK.csv,False,,Dark mode off
+BLOCK.csv,False,,off
+BLOCK.csv,False,,English Russian Spanish Brazil
+BLOCK.csv,False,,English
+BLOCK.csv,False,,Russian
+BLOCK.csv,False,,Spanish
+BLOCK.csv,False,,Brazil
+BLOCK.csv,False,,"Solutions Internet of Things & Embedded Security Learn More Internet of Things & Embedded Security Industrial Cybersecurity Learn More Industrial Cybersecurity Fraud Prevention Learn More Fraud Prevention KasperskyOS-based solutions Learn More KasperskyOS-based solutions Other solutions Kaspersky for Security Operations Center Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace Industries National Cybersecurity Learn More National Cybersecurity Industrial Cybersecurity Learn More Industrial Cybersecurity Finance Services Cybersecurity Learn More Finance Services Cybersecurity Healthcare Cybersecurity Learn More Healthcare Cybersecurity Transportation Cybersecurity Learn More Transportation Cybersecurity Retail Cybersecurity Learn More Retail Cybersecurity Other Industries Telecom Cybersecurity View all Products Kaspersky Next NEW! Learn More <figure><img alt="""" src=""https://media.kasperskydaily.com/wp-content/uploads/sites/92/2024/04/10052437/k_Next_RGB_black_icon.png""></figure>Kaspersky Next <small class=""label-inline red"">NEW!</small> Kaspersky XDR Learn More <span class=""surtitle"">Kaspersky</span>XDR Kaspersky Endpoint Security for Business Learn More <span class=""surtitle"">Kaspersky</span>Endpoint Security for Business Kaspersky EDR Expert Learn More <span class=""surtitle"">Kaspersky</span>EDR Expert Kaspersky EDR Optimum Learn More <span class=""surtitle"">Kaspersky</span>EDR Optimum Kaspersky Anti Targeted Attack Platform Learn More <span class=""surtitle"">Kaspersky</span>Anti Targeted Attack Platform Kaspersky Hybrid Cloud Security Learn More <span class=""surtitle"">Kaspersky</span>Hybrid Cloud Security Kaspersky SD-WAN Learn More <span class=""surtitle"">Kaspersky</span>SD-WAN Kaspersky Industrial CyberSecurity Learn More <span class=""surtitle"">Kaspersky</span>Industrial CyberSecurity Kaspersky Container Security Learn More <span class=""surtitle"">Kaspersky</span>Container Security Other Products Kaspersky Security for Internet Gateway Kaspersky Embedded Systems Security Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace Kaspersky Security for Mail Server View All Services Kaspersky Cybersecurity Services Learn More <span class=""surtitle"">Kaspersky</span>Cybersecurity Services Kaspersky Security Awareness Learn More <span class=""surtitle"">Kaspersky</span>Security Awareness Kaspersky Premium Support Learn More <span class=""surtitle"">Kaspersky</span>Premium Support Kaspersky Threat Intelligence Learn More <span class=""surtitle"">Kaspersky</span>Threat Intelligence Kaspersky Managed Detection and Response Learn More <span class=""surtitle"">Kaspersky</span>Managed Detection and Response Kaspersky Compromise Assessment Learn More <span class=""surtitle"">Kaspersky</span>Compromise Assessment Kaspersky SOC Consulting Learn More <span class=""surtitle"">Kaspersky</span>SOC Consulting Other Services Kaspersky Professional Services Kaspersky Incident Response Kaspersky Cybersecurity Training View All Resource Center Case Studies White Papers Datasheets Technologies MITRE ATT&CK About Us Transparency Corporate News Press Center Careers Sponsorship Policy Blog Contacts GDPR"
+BLOCK.csv,False,,Solutions
+BLOCK.csv,False,,Internet of Things & Embedded Security Learn More Internet of Things & Embedded Security Industrial Cybersecurity Learn More Industrial Cybersecurity Fraud Prevention Learn More Fraud Prevention KasperskyOS-based solutions Learn More KasperskyOS-based solutions Other solutions Kaspersky for Security Operations Center Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace
+BLOCK.csv,False,,Internet of Things & Embedded Security Learn More Internet of Things & Embedded Security Industrial Cybersecurity Learn More Industrial Cybersecurity Fraud Prevention Learn More Fraud Prevention KasperskyOS-based solutions Learn More KasperskyOS-based solutions
+BLOCK.csv,False,,Internet of Things & Embedded Security
+BLOCK.csv,False,,Learn More Internet of Things & Embedded Security
+BLOCK.csv,False,,Industrial Cybersecurity Learn More Industrial Cybersecurity Fraud Prevention Learn More Fraud Prevention KasperskyOS-based solutions Learn More KasperskyOS-based solutions
+BLOCK.csv,False,,Industrial Cybersecurity
+BLOCK.csv,False,,Learn More Industrial Cybersecurity
+BLOCK.csv,False,,Fraud Prevention Learn More Fraud Prevention KasperskyOS-based solutions Learn More KasperskyOS-based solutions
+BLOCK.csv,False,,Fraud Prevention
+BLOCK.csv,False,,Learn More Fraud Prevention
+BLOCK.csv,False,,KasperskyOS-based solutions Learn More KasperskyOS-based solutions
+BLOCK.csv,False,,KasperskyOS-based solutions
+BLOCK.csv,False,,Learn More KasperskyOS-based solutions
+BLOCK.csv,False,,Other solutions Kaspersky for Security Operations Center Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace
+BLOCK.csv,False,,Kaspersky for Security Operations Center Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace
+BLOCK.csv,False,,Kaspersky for Security Operations Center
+BLOCK.csv,False,,Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace
+BLOCK.csv,False,,Kaspersky IoT Infrastructure Security
+BLOCK.csv,False,,Kaspersky Secure Remote Workspace
+BLOCK.csv,False,,"Industries National Cybersecurity Learn More National Cybersecurity Industrial Cybersecurity Learn More Industrial Cybersecurity Finance Services Cybersecurity Learn More Finance Services Cybersecurity Healthcare Cybersecurity Learn More Healthcare Cybersecurity Transportation Cybersecurity Learn More Transportation Cybersecurity Retail Cybersecurity Learn More Retail Cybersecurity Other Industries Telecom Cybersecurity View all Products Kaspersky Next NEW! Learn More <figure><img alt="""" src=""https://media.kasperskydaily.com/wp-content/uploads/sites/92/2024/04/10052437/k_Next_RGB_black_icon.png""></figure>Kaspersky Next <small class=""label-inline red"">NEW!</small> Kaspersky XDR Learn More <span class=""surtitle"">Kaspersky</span>XDR Kaspersky Endpoint Security for Business Learn More <span class=""surtitle"">Kaspersky</span>Endpoint Security for Business Kaspersky EDR Expert Learn More <span class=""surtitle"">Kaspersky</span>EDR Expert Kaspersky EDR Optimum Learn More <span class=""surtitle"">Kaspersky</span>EDR Optimum Kaspersky Anti Targeted Attack Platform Learn More <span class=""surtitle"">Kaspersky</span>Anti Targeted Attack Platform Kaspersky Hybrid Cloud Security Learn More <span class=""surtitle"">Kaspersky</span>Hybrid Cloud Security Kaspersky SD-WAN Learn More <span class=""surtitle"">Kaspersky</span>SD-WAN Kaspersky Industrial CyberSecurity Learn More <span class=""surtitle"">Kaspersky</span>Industrial CyberSecurity Kaspersky Container Security Learn More <span class=""surtitle"">Kaspersky</span>Container Security Other Products Kaspersky Security for Internet Gateway Kaspersky Embedded Systems Security Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace Kaspersky Security for Mail Server View All Services Kaspersky Cybersecurity Services Learn More <span class=""surtitle"">Kaspersky</span>Cybersecurity Services Kaspersky Security Awareness Learn More <span class=""surtitle"">Kaspersky</span>Security Awareness Kaspersky Premium Support Learn More <span class=""surtitle"">Kaspersky</span>Premium Support Kaspersky Threat Intelligence Learn More <span class=""surtitle"">Kaspersky</span>Threat Intelligence Kaspersky Managed Detection and Response Learn More <span class=""surtitle"">Kaspersky</span>Managed Detection and Response Kaspersky Compromise Assessment Learn More <span class=""surtitle"">Kaspersky</span>Compromise Assessment Kaspersky SOC Consulting Learn More <span class=""surtitle"">Kaspersky</span>SOC Consulting Other Services Kaspersky Professional Services Kaspersky Incident Response Kaspersky Cybersecurity Training View All Resource Center Case Studies White Papers Datasheets Technologies MITRE ATT&CK About Us Transparency Corporate News Press Center Careers Sponsorship Policy Blog Contacts GDPR"
+BLOCK.csv,False,,Industries
+BLOCK.csv,False,,National Cybersecurity Learn More National Cybersecurity Industrial Cybersecurity Learn More Industrial Cybersecurity Finance Services Cybersecurity Learn More Finance Services Cybersecurity Healthcare Cybersecurity Learn More Healthcare Cybersecurity Transportation Cybersecurity Learn More Transportation Cybersecurity Retail Cybersecurity Learn More Retail Cybersecurity Other Industries Telecom Cybersecurity View all
+BLOCK.csv,False,,National Cybersecurity Learn More National Cybersecurity Industrial Cybersecurity Learn More Industrial Cybersecurity Finance Services Cybersecurity Learn More Finance Services Cybersecurity Healthcare Cybersecurity Learn More Healthcare Cybersecurity Transportation Cybersecurity Learn More Transportation Cybersecurity Retail Cybersecurity Learn More Retail Cybersecurity
+BLOCK.csv,False,,National Cybersecurity
+BLOCK.csv,False,,Learn More National Cybersecurity
+BLOCK.csv,False,,Industrial Cybersecurity Learn More Industrial Cybersecurity Finance Services Cybersecurity Learn More Finance Services Cybersecurity Healthcare Cybersecurity Learn More Healthcare Cybersecurity Transportation Cybersecurity Learn More Transportation Cybersecurity Retail Cybersecurity Learn More Retail Cybersecurity
+BLOCK.csv,False,,Finance Services Cybersecurity Learn More Finance Services Cybersecurity Healthcare Cybersecurity Learn More Healthcare Cybersecurity Transportation Cybersecurity Learn More Transportation Cybersecurity Retail Cybersecurity Learn More Retail Cybersecurity
+BLOCK.csv,False,,Finance Services Cybersecurity
+BLOCK.csv,False,,Learn More Finance Services Cybersecurity
+BLOCK.csv,False,,Healthcare Cybersecurity Learn More Healthcare Cybersecurity Transportation Cybersecurity Learn More Transportation Cybersecurity Retail Cybersecurity Learn More Retail Cybersecurity
+BLOCK.csv,False,,Healthcare Cybersecurity
+BLOCK.csv,False,,Learn More Healthcare Cybersecurity
+BLOCK.csv,False,,Transportation Cybersecurity Learn More Transportation Cybersecurity Retail Cybersecurity Learn More Retail Cybersecurity
+BLOCK.csv,False,,Transportation Cybersecurity
+BLOCK.csv,False,,Learn More Transportation Cybersecurity
+BLOCK.csv,False,,Retail Cybersecurity Learn More Retail Cybersecurity
+BLOCK.csv,False,,Retail Cybersecurity
+BLOCK.csv,False,,Learn More Retail Cybersecurity
+BLOCK.csv,False,,Other Industries Telecom Cybersecurity View all
+BLOCK.csv,False,,Telecom Cybersecurity View all
+BLOCK.csv,False,,Telecom Cybersecurity
+BLOCK.csv,False,,View all
+BLOCK.csv,False,,"Products Kaspersky Next NEW! Learn More <figure><img alt="""" src=""https://media.kasperskydaily.com/wp-content/uploads/sites/92/2024/04/10052437/k_Next_RGB_black_icon.png""></figure>Kaspersky Next <small class=""label-inline red"">NEW!</small> Kaspersky XDR Learn More <span class=""surtitle"">Kaspersky</span>XDR Kaspersky Endpoint Security for Business Learn More <span class=""surtitle"">Kaspersky</span>Endpoint Security for Business Kaspersky EDR Expert Learn More <span class=""surtitle"">Kaspersky</span>EDR Expert Kaspersky EDR Optimum Learn More <span class=""surtitle"">Kaspersky</span>EDR Optimum Kaspersky Anti Targeted Attack Platform Learn More <span class=""surtitle"">Kaspersky</span>Anti Targeted Attack Platform Kaspersky Hybrid Cloud Security Learn More <span class=""surtitle"">Kaspersky</span>Hybrid Cloud Security Kaspersky SD-WAN Learn More <span class=""surtitle"">Kaspersky</span>SD-WAN Kaspersky Industrial CyberSecurity Learn More <span class=""surtitle"">Kaspersky</span>Industrial CyberSecurity Kaspersky Container Security Learn More <span class=""surtitle"">Kaspersky</span>Container Security Other Products Kaspersky Security for Internet Gateway Kaspersky Embedded Systems Security Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace Kaspersky Security for Mail Server View All Services Kaspersky Cybersecurity Services Learn More <span class=""surtitle"">Kaspersky</span>Cybersecurity Services Kaspersky Security Awareness Learn More <span class=""surtitle"">Kaspersky</span>Security Awareness Kaspersky Premium Support Learn More <span class=""surtitle"">Kaspersky</span>Premium Support Kaspersky Threat Intelligence Learn More <span class=""surtitle"">Kaspersky</span>Threat Intelligence Kaspersky Managed Detection and Response Learn More <span class=""surtitle"">Kaspersky</span>Managed Detection and Response Kaspersky Compromise Assessment Learn More <span class=""surtitle"">Kaspersky</span>Compromise Assessment Kaspersky SOC Consulting Learn More <span class=""surtitle"">Kaspersky</span>SOC Consulting Other Services Kaspersky Professional Services Kaspersky Incident Response Kaspersky Cybersecurity Training View All Resource Center Case Studies White Papers Datasheets Technologies MITRE ATT&CK About Us Transparency Corporate News Press Center Careers Sponsorship Policy Blog Contacts GDPR"
+BLOCK.csv,False,,Products
+BLOCK.csv,False,,"Kaspersky Next NEW! Learn More <figure><img alt="""" src=""https://media.kasperskydaily.com/wp-content/uploads/sites/92/2024/04/10052437/k_Next_RGB_black_icon.png""></figure>Kaspersky Next <small class=""label-inline red"">NEW!</small> Kaspersky XDR Learn More <span class=""surtitle"">Kaspersky</span>XDR Kaspersky Endpoint Security for Business Learn More <span class=""surtitle"">Kaspersky</span>Endpoint Security for Business Kaspersky EDR Expert Learn More <span class=""surtitle"">Kaspersky</span>EDR Expert Kaspersky EDR Optimum Learn More <span class=""surtitle"">Kaspersky</span>EDR Optimum Kaspersky Anti Targeted Attack Platform Learn More <span class=""surtitle"">Kaspersky</span>Anti Targeted Attack Platform Kaspersky Hybrid Cloud Security Learn More <span class=""surtitle"">Kaspersky</span>Hybrid Cloud Security Kaspersky SD-WAN Learn More <span class=""surtitle"">Kaspersky</span>SD-WAN Kaspersky Industrial CyberSecurity Learn More <span class=""surtitle"">Kaspersky</span>Industrial CyberSecurity Kaspersky Container Security Learn More <span class=""surtitle"">Kaspersky</span>Container Security Other Products Kaspersky Security for Internet Gateway Kaspersky Embedded Systems Security Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace Kaspersky Security for Mail Server View All"
+BLOCK.csv,False,,"Kaspersky Next NEW! Learn More <figure><img alt="""" src=""https://media.kasperskydaily.com/wp-content/uploads/sites/92/2024/04/10052437/k_Next_RGB_black_icon.png""></figure>Kaspersky Next <small class=""label-inline red"">NEW!</small> Kaspersky XDR Learn More <span class=""surtitle"">Kaspersky</span>XDR Kaspersky Endpoint Security for Business Learn More <span class=""surtitle"">Kaspersky</span>Endpoint Security for Business Kaspersky EDR Expert Learn More <span class=""surtitle"">Kaspersky</span>EDR Expert Kaspersky EDR Optimum Learn More <span class=""surtitle"">Kaspersky</span>EDR Optimum Kaspersky Anti Targeted Attack Platform Learn More <span class=""surtitle"">Kaspersky</span>Anti Targeted Attack Platform Kaspersky Hybrid Cloud Security Learn More <span class=""surtitle"">Kaspersky</span>Hybrid Cloud Security Kaspersky SD-WAN Learn More <span class=""surtitle"">Kaspersky</span>SD-WAN Kaspersky Industrial CyberSecurity Learn More <span class=""surtitle"">Kaspersky</span>Industrial CyberSecurity Kaspersky Container Security Learn More <span class=""surtitle"">Kaspersky</span>Container Security"
+BLOCK.csv,False,,Kaspersky Next NEW!
+BLOCK.csv,False,,"Learn More <figure><img alt="""" src=""https://media.kasperskydaily.com/wp-content/uploads/sites/92/2024/04/10052437/k_Next_RGB_black_icon.png""></figure>Kaspersky Next <small class=""label-inline red"">NEW!</small>"
+BLOCK.csv,False,,"<figure><img alt="""" src=""https://media.kasperskydaily.com/wp-content/uploads/sites/92/2024/04/10052437/k_Next_RGB_black_icon.png""></figure>Kaspersky Next <small class=""label-inline red"">NEW!</small>"
+BLOCK.csv,False,,"Kaspersky XDR Learn More <span class=""surtitle"">Kaspersky</span>XDR Kaspersky Endpoint Security for Business Learn More <span class=""surtitle"">Kaspersky</span>Endpoint Security for Business Kaspersky EDR Expert Learn More <span class=""surtitle"">Kaspersky</span>EDR Expert Kaspersky EDR Optimum Learn More <span class=""surtitle"">Kaspersky</span>EDR Optimum Kaspersky Anti Targeted Attack Platform Learn More <span class=""surtitle"">Kaspersky</span>Anti Targeted Attack Platform Kaspersky Hybrid Cloud Security Learn More <span class=""surtitle"">Kaspersky</span>Hybrid Cloud Security Kaspersky SD-WAN Learn More <span class=""surtitle"">Kaspersky</span>SD-WAN Kaspersky Industrial CyberSecurity Learn More <span class=""surtitle"">Kaspersky</span>Industrial CyberSecurity Kaspersky Container Security Learn More <span class=""surtitle"">Kaspersky</span>Container Security"
+BLOCK.csv,False,,Kaspersky XDR
+BLOCK.csv,False,,Kaspersky
+BLOCK.csv,False,,"Learn More <span class=""surtitle"">Kaspersky</span>XDR"
+BLOCK.csv,False,,"<span class=""surtitle"">Kaspersky</span>XDR"
+BLOCK.csv,False,,"Kaspersky Endpoint Security for Business Learn More <span class=""surtitle"">Kaspersky</span>Endpoint Security for Business Kaspersky EDR Expert Learn More <span class=""surtitle"">Kaspersky</span>EDR Expert Kaspersky EDR Optimum Learn More <span class=""surtitle"">Kaspersky</span>EDR Optimum Kaspersky Anti Targeted Attack Platform Learn More <span class=""surtitle"">Kaspersky</span>Anti Targeted Attack Platform Kaspersky Hybrid Cloud Security Learn More <span class=""surtitle"">Kaspersky</span>Hybrid Cloud Security Kaspersky SD-WAN Learn More <span class=""surtitle"">Kaspersky</span>SD-WAN Kaspersky Industrial CyberSecurity Learn More <span class=""surtitle"">Kaspersky</span>Industrial CyberSecurity Kaspersky Container Security Learn More <span class=""surtitle"">Kaspersky</span>Container Security"
+BLOCK.csv,False,,Kaspersky Endpoint Security for Business
+BLOCK.csv,False,,"Learn More <span class=""surtitle"">Kaspersky</span>Endpoint Security for Business"
+BLOCK.csv,False,,"<span class=""surtitle"">Kaspersky</span>Endpoint Security for Business"
+BLOCK.csv,False,,"Kaspersky EDR Expert Learn More <span class=""surtitle"">Kaspersky</span>EDR Expert Kaspersky EDR Optimum Learn More <span class=""surtitle"">Kaspersky</span>EDR Optimum Kaspersky Anti Targeted Attack Platform Learn More <span class=""surtitle"">Kaspersky</span>Anti Targeted Attack Platform Kaspersky Hybrid Cloud Security Learn More <span class=""surtitle"">Kaspersky</span>Hybrid Cloud Security Kaspersky SD-WAN Learn More <span class=""surtitle"">Kaspersky</span>SD-WAN Kaspersky Industrial CyberSecurity Learn More <span class=""surtitle"">Kaspersky</span>Industrial CyberSecurity Kaspersky Container Security Learn More <span class=""surtitle"">Kaspersky</span>Container Security"
+BLOCK.csv,False,,Kaspersky EDR Expert
+BLOCK.csv,False,,"Learn More <span class=""surtitle"">Kaspersky</span>EDR Expert"
+BLOCK.csv,False,,"<span class=""surtitle"">Kaspersky</span>EDR Expert"
+BLOCK.csv,False,,"Kaspersky EDR Optimum Learn More <span class=""surtitle"">Kaspersky</span>EDR Optimum Kaspersky Anti Targeted Attack Platform Learn More <span class=""surtitle"">Kaspersky</span>Anti Targeted Attack Platform Kaspersky Hybrid Cloud Security Learn More <span class=""surtitle"">Kaspersky</span>Hybrid Cloud Security Kaspersky SD-WAN Learn More <span class=""surtitle"">Kaspersky</span>SD-WAN Kaspersky Industrial CyberSecurity Learn More <span class=""surtitle"">Kaspersky</span>Industrial CyberSecurity Kaspersky Container Security Learn More <span class=""surtitle"">Kaspersky</span>Container Security"
+BLOCK.csv,False,,Kaspersky EDR Optimum
+BLOCK.csv,False,,"Learn More <span class=""surtitle"">Kaspersky</span>EDR Optimum"
+BLOCK.csv,False,,"<span class=""surtitle"">Kaspersky</span>EDR Optimum"
+BLOCK.csv,False,,"Kaspersky Anti Targeted Attack Platform Learn More <span class=""surtitle"">Kaspersky</span>Anti Targeted Attack Platform Kaspersky Hybrid Cloud Security Learn More <span class=""surtitle"">Kaspersky</span>Hybrid Cloud Security Kaspersky SD-WAN Learn More <span class=""surtitle"">Kaspersky</span>SD-WAN Kaspersky Industrial CyberSecurity Learn More <span class=""surtitle"">Kaspersky</span>Industrial CyberSecurity Kaspersky Container Security Learn More <span class=""surtitle"">Kaspersky</span>Container Security"
+BLOCK.csv,False,,Kaspersky Anti Targeted Attack Platform
+BLOCK.csv,False,,"Learn More <span class=""surtitle"">Kaspersky</span>Anti Targeted Attack Platform"
+BLOCK.csv,False,,"<span class=""surtitle"">Kaspersky</span>Anti Targeted Attack Platform"
+BLOCK.csv,False,,"Kaspersky Hybrid Cloud Security Learn More <span class=""surtitle"">Kaspersky</span>Hybrid Cloud Security Kaspersky SD-WAN Learn More <span class=""surtitle"">Kaspersky</span>SD-WAN Kaspersky Industrial CyberSecurity Learn More <span class=""surtitle"">Kaspersky</span>Industrial CyberSecurity Kaspersky Container Security Learn More <span class=""surtitle"">Kaspersky</span>Container Security"
+BLOCK.csv,False,,Kaspersky Hybrid Cloud Security
+BLOCK.csv,False,,"Learn More <span class=""surtitle"">Kaspersky</span>Hybrid Cloud Security"
+BLOCK.csv,False,,"<span class=""surtitle"">Kaspersky</span>Hybrid Cloud Security"
+BLOCK.csv,False,,"Kaspersky SD-WAN Learn More <span class=""surtitle"">Kaspersky</span>SD-WAN Kaspersky Industrial CyberSecurity Learn More <span class=""surtitle"">Kaspersky</span>Industrial CyberSecurity Kaspersky Container Security Learn More <span class=""surtitle"">Kaspersky</span>Container Security"
+BLOCK.csv,False,,Kaspersky SD-WAN
+BLOCK.csv,False,,"Learn More <span class=""surtitle"">Kaspersky</span>SD-WAN"
+BLOCK.csv,False,,"<span class=""surtitle"">Kaspersky</span>SD-WAN"
+BLOCK.csv,False,,"Kaspersky Industrial CyberSecurity Learn More <span class=""surtitle"">Kaspersky</span>Industrial CyberSecurity Kaspersky Container Security Learn More <span class=""surtitle"">Kaspersky</span>Container Security"
+BLOCK.csv,False,,Kaspersky Industrial CyberSecurity
+BLOCK.csv,False,,"Learn More <span class=""surtitle"">Kaspersky</span>Industrial CyberSecurity"
+BLOCK.csv,False,,"<span class=""surtitle"">Kaspersky</span>Industrial CyberSecurity"
+BLOCK.csv,False,,"Kaspersky Container Security Learn More <span class=""surtitle"">Kaspersky</span>Container Security"
+BLOCK.csv,False,,Kaspersky Container Security
+BLOCK.csv,False,,"Learn More <span class=""surtitle"">Kaspersky</span>Container Security"
+BLOCK.csv,False,,"<span class=""surtitle"">Kaspersky</span>Container Security"
+BLOCK.csv,False,,Other Products Kaspersky Security for Internet Gateway Kaspersky Embedded Systems Security Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace Kaspersky Security for Mail Server View All
+BLOCK.csv,False,,Kaspersky Security for Internet Gateway Kaspersky Embedded Systems Security Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace Kaspersky Security for Mail Server View All
+BLOCK.csv,False,,Kaspersky Security for Internet Gateway
+BLOCK.csv,False,,Kaspersky Embedded Systems Security Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace Kaspersky Security for Mail Server View All
+BLOCK.csv,False,,Kaspersky Embedded Systems Security
+BLOCK.csv,False,,Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace Kaspersky Security for Mail Server View All
+BLOCK.csv,False,,Kaspersky Secure Remote Workspace Kaspersky Security for Mail Server View All
+BLOCK.csv,False,,Kaspersky Security for Mail Server View All
+BLOCK.csv,False,,Kaspersky Security for Mail Server
+BLOCK.csv,False,,View All
+BLOCK.csv,False,,"Services Kaspersky Cybersecurity Services Learn More <span class=""surtitle"">Kaspersky</span>Cybersecurity Services Kaspersky Security Awareness Learn More <span class=""surtitle"">Kaspersky</span>Security Awareness Kaspersky Premium Support Learn More <span class=""surtitle"">Kaspersky</span>Premium Support Kaspersky Threat Intelligence Learn More <span class=""surtitle"">Kaspersky</span>Threat Intelligence Kaspersky Managed Detection and Response Learn More <span class=""surtitle"">Kaspersky</span>Managed Detection and Response Kaspersky Compromise Assessment Learn More <span class=""surtitle"">Kaspersky</span>Compromise Assessment Kaspersky SOC Consulting Learn More <span class=""surtitle"">Kaspersky</span>SOC Consulting Other Services Kaspersky Professional Services Kaspersky Incident Response Kaspersky Cybersecurity Training View All Resource Center Case Studies White Papers Datasheets Technologies MITRE ATT&CK About Us Transparency Corporate News Press Center Careers Sponsorship Policy Blog Contacts GDPR"
+BLOCK.csv,False,,Services
+BLOCK.csv,False,,"Kaspersky Cybersecurity Services Learn More <span class=""surtitle"">Kaspersky</span>Cybersecurity Services Kaspersky Security Awareness Learn More <span class=""surtitle"">Kaspersky</span>Security Awareness Kaspersky Premium Support Learn More <span class=""surtitle"">Kaspersky</span>Premium Support Kaspersky Threat Intelligence Learn More <span class=""surtitle"">Kaspersky</span>Threat Intelligence Kaspersky Managed Detection and Response Learn More <span class=""surtitle"">Kaspersky</span>Managed Detection and Response Kaspersky Compromise Assessment Learn More <span class=""surtitle"">Kaspersky</span>Compromise Assessment Kaspersky SOC Consulting Learn More <span class=""surtitle"">Kaspersky</span>SOC Consulting Other Services Kaspersky Professional Services Kaspersky Incident Response Kaspersky Cybersecurity Training View All"
+BLOCK.csv,False,,"Kaspersky Cybersecurity Services Learn More <span class=""surtitle"">Kaspersky</span>Cybersecurity Services Kaspersky Security Awareness Learn More <span class=""surtitle"">Kaspersky</span>Security Awareness Kaspersky Premium Support Learn More <span class=""surtitle"">Kaspersky</span>Premium Support Kaspersky Threat Intelligence Learn More <span class=""surtitle"">Kaspersky</span>Threat Intelligence Kaspersky Managed Detection and Response Learn More <span class=""surtitle"">Kaspersky</span>Managed Detection and Response Kaspersky Compromise Assessment Learn More <span class=""surtitle"">Kaspersky</span>Compromise Assessment Kaspersky SOC Consulting Learn More <span class=""surtitle"">Kaspersky</span>SOC Consulting"
+BLOCK.csv,False,,Kaspersky Cybersecurity Services
+BLOCK.csv,False,,"Learn More <span class=""surtitle"">Kaspersky</span>Cybersecurity Services"
+BLOCK.csv,False,,"<span class=""surtitle"">Kaspersky</span>Cybersecurity Services"
+BLOCK.csv,False,,"Kaspersky Security Awareness Learn More <span class=""surtitle"">Kaspersky</span>Security Awareness Kaspersky Premium Support Learn More <span class=""surtitle"">Kaspersky</span>Premium Support Kaspersky Threat Intelligence Learn More <span class=""surtitle"">Kaspersky</span>Threat Intelligence Kaspersky Managed Detection and Response Learn More <span class=""surtitle"">Kaspersky</span>Managed Detection and Response Kaspersky Compromise Assessment Learn More <span class=""surtitle"">Kaspersky</span>Compromise Assessment Kaspersky SOC Consulting Learn More <span class=""surtitle"">Kaspersky</span>SOC Consulting"
+BLOCK.csv,False,,Kaspersky Security Awareness
+BLOCK.csv,False,,"Learn More <span class=""surtitle"">Kaspersky</span>Security Awareness"
+BLOCK.csv,False,,"<span class=""surtitle"">Kaspersky</span>Security Awareness"
+BLOCK.csv,False,,"Kaspersky Premium Support Learn More <span class=""surtitle"">Kaspersky</span>Premium Support Kaspersky Threat Intelligence Learn More <span class=""surtitle"">Kaspersky</span>Threat Intelligence Kaspersky Managed Detection and Response Learn More <span class=""surtitle"">Kaspersky</span>Managed Detection and Response Kaspersky Compromise Assessment Learn More <span class=""surtitle"">Kaspersky</span>Compromise Assessment Kaspersky SOC Consulting Learn More <span class=""surtitle"">Kaspersky</span>SOC Consulting"
+BLOCK.csv,False,,Kaspersky Premium Support
+BLOCK.csv,False,,"Learn More <span class=""surtitle"">Kaspersky</span>Premium Support"
+BLOCK.csv,False,,"<span class=""surtitle"">Kaspersky</span>Premium Support"
+BLOCK.csv,False,,"Kaspersky Threat Intelligence Learn More <span class=""surtitle"">Kaspersky</span>Threat Intelligence Kaspersky Managed Detection and Response Learn More <span class=""surtitle"">Kaspersky</span>Managed Detection and Response Kaspersky Compromise Assessment Learn More <span class=""surtitle"">Kaspersky</span>Compromise Assessment Kaspersky SOC Consulting Learn More <span class=""surtitle"">Kaspersky</span>SOC Consulting"
+BLOCK.csv,False,,Kaspersky Threat Intelligence
+BLOCK.csv,False,,"Learn More <span class=""surtitle"">Kaspersky</span>Threat Intelligence"
+BLOCK.csv,False,,"<span class=""surtitle"">Kaspersky</span>Threat Intelligence"
+BLOCK.csv,False,,"Kaspersky Managed Detection and Response Learn More <span class=""surtitle"">Kaspersky</span>Managed Detection and Response Kaspersky Compromise Assessment Learn More <span class=""surtitle"">Kaspersky</span>Compromise Assessment Kaspersky SOC Consulting Learn More <span class=""surtitle"">Kaspersky</span>SOC Consulting"
+BLOCK.csv,False,,Kaspersky Managed Detection and Response
+BLOCK.csv,False,,"Learn More <span class=""surtitle"">Kaspersky</span>Managed Detection and Response"
+BLOCK.csv,False,,"<span class=""surtitle"">Kaspersky</span>Managed Detection and Response"
+BLOCK.csv,False,,"Kaspersky Compromise Assessment Learn More <span class=""surtitle"">Kaspersky</span>Compromise Assessment Kaspersky SOC Consulting Learn More <span class=""surtitle"">Kaspersky</span>SOC Consulting"
+BLOCK.csv,False,,Kaspersky Compromise Assessment
+BLOCK.csv,False,,"Learn More <span class=""surtitle"">Kaspersky</span>Compromise Assessment"
+BLOCK.csv,False,,"<span class=""surtitle"">Kaspersky</span>Compromise Assessment"
+BLOCK.csv,False,,"Kaspersky SOC Consulting Learn More <span class=""surtitle"">Kaspersky</span>SOC Consulting"
+BLOCK.csv,False,,Kaspersky SOC Consulting
+BLOCK.csv,False,,"Learn More <span class=""surtitle"">Kaspersky</span>SOC Consulting"
+BLOCK.csv,False,,"<span class=""surtitle"">Kaspersky</span>SOC Consulting"
+BLOCK.csv,False,,Other Services Kaspersky Professional Services Kaspersky Incident Response Kaspersky Cybersecurity Training View All
+BLOCK.csv,False,,Kaspersky Professional Services Kaspersky Incident Response Kaspersky Cybersecurity Training View All
+BLOCK.csv,False,,Kaspersky Professional Services
+BLOCK.csv,False,,Kaspersky Incident Response Kaspersky Cybersecurity Training View All
+BLOCK.csv,False,,Kaspersky Incident Response
+BLOCK.csv,False,,Kaspersky Cybersecurity Training View All
+BLOCK.csv,False,,Kaspersky Cybersecurity Training
+BLOCK.csv,False,,Resource Center Case Studies White Papers Datasheets Technologies MITRE ATT&CK About Us Transparency Corporate News Press Center Careers Sponsorship Policy Blog Contacts GDPR
+BLOCK.csv,False,,Resource Center
+BLOCK.csv,False,,Case Studies White Papers Datasheets Technologies MITRE ATT&CK
+BLOCK.csv,False,,Case Studies
+BLOCK.csv,False,,White Papers Datasheets Technologies MITRE ATT&CK
+BLOCK.csv,False,,White Papers
+BLOCK.csv,False,,Datasheets Technologies MITRE ATT&CK
+BLOCK.csv,False,,Datasheets
+BLOCK.csv,False,,Technologies MITRE ATT&CK
+BLOCK.csv,False,,Technologies
+BLOCK.csv,False,,MITRE ATT&CK
+BLOCK.csv,False,,About Us Transparency Corporate News Press Center Careers Sponsorship Policy Blog Contacts GDPR
+BLOCK.csv,False,,About Us
+BLOCK.csv,False,,Transparency Corporate News Press Center Careers Sponsorship Policy Blog Contacts
+BLOCK.csv,False,,Transparency
+BLOCK.csv,False,,Corporate News Press Center Careers Sponsorship Policy Blog Contacts
+BLOCK.csv,False,,Corporate News
+BLOCK.csv,False,,Press Center Careers Sponsorship Policy Blog Contacts
+BLOCK.csv,False,,Press Center
+BLOCK.csv,False,,Careers Sponsorship Policy Blog Contacts
+BLOCK.csv,False,,Careers
+BLOCK.csv,False,,Sponsorship Policy Blog Contacts
+BLOCK.csv,False,,Sponsorship
+BLOCK.csv,False,,Policy Blog Contacts
+BLOCK.csv,False,,Policy Blog
+BLOCK.csv,False,,Contacts
+BLOCK.csv,False,,GDPR
+BLOCK.csv,False,,Securelist menu
+BLOCK.csv,False,,English Russian Spanish Brazil Existing Customers Personal My Kaspersky Renew your product Update your product Customer support Business KSOS portal Kaspersky Business Hub Technical Support Knowledge Base Renew License Home Products Trials&Update Resource Center Business Kaspersky Next Small Business (1-50 employees) Medium Business (51-999 employees) Enterprise (1000+ employees) Securelist Threats Financial threats Mobile threats Web threats Secure environment (IoT) Vulnerabilities and exploits Spam and Phishing Industrial threats Categories APT reports Incidents Research Malware reports Spam and phishing reports Publications Kaspersky Security Bulletin Archive All Tags APT Logbook Webinars Statistics Encyclopedia Threats descriptions KSB 2021 About Us Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts Partners Find a Partner Partner Program
+BLOCK.csv,False,,Existing Customers Personal My Kaspersky Renew your product Update your product Customer support Business KSOS portal Kaspersky Business Hub Technical Support Knowledge Base Renew License Home Products Trials&Update Resource Center Business Kaspersky Next Small Business (1-50 employees) Medium Business (51-999 employees) Enterprise (1000+ employees) Securelist Threats Financial threats Mobile threats Web threats Secure environment (IoT) Vulnerabilities and exploits Spam and Phishing Industrial threats Categories APT reports Incidents Research Malware reports Spam and phishing reports Publications Kaspersky Security Bulletin Archive All Tags APT Logbook Webinars Statistics Encyclopedia Threats descriptions KSB 2021 About Us Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts Partners Find a Partner Partner Program
+BLOCK.csv,False,,Existing Customers
+BLOCK.csv,False,,Personal My Kaspersky Renew your product Update your product Customer support Business KSOS portal Kaspersky Business Hub Technical Support Knowledge Base Renew License
+BLOCK.csv,False,,Personal
+BLOCK.csv,False,,My Kaspersky Renew your product Update your product Customer support
+BLOCK.csv,False,,My Kaspersky
+BLOCK.csv,False,,Renew your product Update your product Customer support
+BLOCK.csv,False,,Renew your product
+BLOCK.csv,False,,Update your product Customer support
+BLOCK.csv,False,,Update your product
+BLOCK.csv,False,,Customer support
+BLOCK.csv,False,,Business KSOS portal Kaspersky Business Hub Technical Support Knowledge Base Renew License
+BLOCK.csv,False,,Business
+BLOCK.csv,False,,KSOS portal Kaspersky Business Hub Technical Support Knowledge Base Renew License
+BLOCK.csv,False,,KSOS portal
+BLOCK.csv,False,,Kaspersky Business Hub Technical Support Knowledge Base Renew License
+BLOCK.csv,False,,Kaspersky Business Hub
+BLOCK.csv,False,,Technical Support Knowledge Base Renew License
+BLOCK.csv,False,,Technical Support
+BLOCK.csv,False,,Knowledge Base Renew License
+BLOCK.csv,False,,Knowledge Base
+BLOCK.csv,False,,Renew License
+BLOCK.csv,False,,Home Products Trials&Update Resource Center Business Kaspersky Next Small Business (1-50 employees) Medium Business (51-999 employees) Enterprise (1000+ employees) Securelist Threats Financial threats Mobile threats Web threats Secure environment (IoT) Vulnerabilities and exploits Spam and Phishing Industrial threats Categories APT reports Incidents Research Malware reports Spam and phishing reports Publications Kaspersky Security Bulletin Archive All Tags APT Logbook Webinars Statistics Encyclopedia Threats descriptions KSB 2021 About Us Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts Partners Find a Partner Partner Program
+BLOCK.csv,False,,Home
+BLOCK.csv,False,,Products Trials&Update Resource Center
+BLOCK.csv,False,,Trials&Update Resource Center
+BLOCK.csv,False,,Trials&Update
+BLOCK.csv,False,,Business Kaspersky Next Small Business (1-50 employees) Medium Business (51-999 employees) Enterprise (1000+ employees) Securelist Threats Financial threats Mobile threats Web threats Secure environment (IoT) Vulnerabilities and exploits Spam and Phishing Industrial threats Categories APT reports Incidents Research Malware reports Spam and phishing reports Publications Kaspersky Security Bulletin Archive All Tags APT Logbook Webinars Statistics Encyclopedia Threats descriptions KSB 2021 About Us Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts Partners Find a Partner Partner Program
+BLOCK.csv,False,,Kaspersky Next Small Business (1-50 employees) Medium Business (51-999 employees) Enterprise (1000+ employees)
+BLOCK.csv,False,,Kaspersky Next
+BLOCK.csv,False,,Small Business (1-50 employees) Medium Business (51-999 employees) Enterprise (1000+ employees)
+BLOCK.csv,False,,Small Business (1-50 employees)
+BLOCK.csv,False,,Medium Business (51-999 employees) Enterprise (1000+ employees)
+BLOCK.csv,False,,Medium Business (51-999 employees)
+BLOCK.csv,False,,Enterprise (1000+ employees)
+BLOCK.csv,False,,Securelist Threats Financial threats Mobile threats Web threats Secure environment (IoT) Vulnerabilities and exploits Spam and Phishing Industrial threats Categories APT reports Incidents Research Malware reports Spam and phishing reports Publications Kaspersky Security Bulletin Archive All Tags APT Logbook Webinars Statistics Encyclopedia Threats descriptions KSB 2021 About Us Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts Partners Find a Partner Partner Program
+BLOCK.csv,False,,Securelist
+BLOCK.csv,False,,Threats Financial threats Mobile threats Web threats Secure environment (IoT) Vulnerabilities and exploits Spam and Phishing Industrial threats Categories APT reports Incidents Research Malware reports Spam and phishing reports Publications Kaspersky Security Bulletin Archive All Tags APT Logbook Webinars Statistics Encyclopedia Threats descriptions KSB 2021 About Us Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts Partners Find a Partner Partner Program
+BLOCK.csv,False,,Threats
+BLOCK.csv,False,,Financial threats Mobile threats Web threats Secure environment (IoT) Vulnerabilities and exploits Spam and Phishing Industrial threats
+BLOCK.csv,False,,Financial threats
+BLOCK.csv,False,,Mobile threats Web threats Secure environment (IoT) Vulnerabilities and exploits Spam and Phishing Industrial threats
+BLOCK.csv,False,,Mobile threats
+BLOCK.csv,False,,Web threats Secure environment (IoT) Vulnerabilities and exploits Spam and Phishing Industrial threats
+BLOCK.csv,False,,Web threats
+BLOCK.csv,False,,Secure environment (IoT) Vulnerabilities and exploits Spam and Phishing Industrial threats
+BLOCK.csv,False,,Secure environment (IoT)
+BLOCK.csv,False,,Vulnerabilities and exploits Spam and Phishing Industrial threats
+BLOCK.csv,False,,Vulnerabilities and exploits
+BLOCK.csv,False,,Spam and Phishing Industrial threats
+BLOCK.csv,False,,Spam and Phishing
+BLOCK.csv,False,,Industrial threats
+BLOCK.csv,False,,Categories APT reports Incidents Research Malware reports Spam and phishing reports Publications Kaspersky Security Bulletin Archive All Tags APT Logbook Webinars Statistics Encyclopedia Threats descriptions KSB 2021 About Us Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts Partners Find a Partner Partner Program
+BLOCK.csv,False,,Categories
+BLOCK.csv,False,,APT reports Incidents Research Malware reports Spam and phishing reports Publications Kaspersky Security Bulletin
+BLOCK.csv,False,,APT reports
+BLOCK.csv,False,,Incidents Research Malware reports Spam and phishing reports Publications Kaspersky Security Bulletin
+BLOCK.csv,False,,Incidents
+BLOCK.csv,False,,Research Malware reports Spam and phishing reports Publications Kaspersky Security Bulletin
+BLOCK.csv,False,,Research
+BLOCK.csv,False,,Malware reports Spam and phishing reports Publications Kaspersky Security Bulletin
+BLOCK.csv,False,,Malware reports
+BLOCK.csv,False,,Spam and phishing reports Publications Kaspersky Security Bulletin
+BLOCK.csv,False,,Spam and phishing reports
+BLOCK.csv,False,,Publications Kaspersky Security Bulletin
+BLOCK.csv,False,,Publications
+BLOCK.csv,False,,Kaspersky Security Bulletin
+BLOCK.csv,False,,Archive All Tags APT Logbook Webinars Statistics Encyclopedia Threats descriptions KSB 2021 About Us Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts Partners Find a Partner Partner Program
+BLOCK.csv,False,,Archive
+BLOCK.csv,False,,All Tags APT Logbook Webinars Statistics Encyclopedia Threats descriptions KSB 2021 About Us Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts Partners Find a Partner Partner Program
+BLOCK.csv,False,,All Tags
+BLOCK.csv,False,,APT Logbook Webinars Statistics Encyclopedia Threats descriptions KSB 2021 About Us Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts Partners Find a Partner Partner Program
+BLOCK.csv,False,,APT Logbook
+BLOCK.csv,False,,Webinars Statistics Encyclopedia Threats descriptions KSB 2021 About Us Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts Partners Find a Partner Partner Program
+BLOCK.csv,False,,Webinars
+BLOCK.csv,False,,Statistics Encyclopedia Threats descriptions KSB 2021 About Us Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts Partners Find a Partner Partner Program
+BLOCK.csv,False,,Statistics
+BLOCK.csv,False,,Encyclopedia Threats descriptions KSB 2021 About Us Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts Partners Find a Partner Partner Program
+BLOCK.csv,False,,Encyclopedia
+BLOCK.csv,False,,Threats descriptions KSB 2021 About Us Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts Partners Find a Partner Partner Program
+BLOCK.csv,False,,Threats descriptions
+BLOCK.csv,False,,KSB 2021 About Us Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts Partners Find a Partner Partner Program
+BLOCK.csv,False,,KSB 2021
+BLOCK.csv,False,,About Us Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts Partners Find a Partner Partner Program
+BLOCK.csv,False,,Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts
+BLOCK.csv,False,,Company
+BLOCK.csv,False,,Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts
+BLOCK.csv,False,,Corporate News Press Center Careers Sponsorships Policy Blog Contacts
+BLOCK.csv,False,,Press Center Careers Sponsorships Policy Blog Contacts
+BLOCK.csv,False,,Careers Sponsorships Policy Blog Contacts
+BLOCK.csv,False,,Sponsorships Policy Blog Contacts
+BLOCK.csv,False,,Sponsorships
+BLOCK.csv,False,,Partners Find a Partner Partner Program
+BLOCK.csv,False,,Partners
+BLOCK.csv,False,,Find a Partner Partner Program
+BLOCK.csv,False,,Find a Partner
+BLOCK.csv,False,,Partner Program
+BLOCK.csv,False,,Content menu Close
+BLOCK.csv,False,,Content menu
+BLOCK.csv,False,,Close
+BLOCK.csv,False,,Subscribe
+BLOCK.csv,False,,Threat Response
+BLOCK.csv,False,,APT (Targeted attacks)
+BLOCK.csv,False,,Spam and phishing
+BLOCK.csv,False,,All threats
+BLOCK.csv,False,,Malware descriptions
+BLOCK.csv,False,,Security Bulletin
+BLOCK.csv,False,,Security technologies
+BLOCK.csv,False,,All categories
+BLOCK.csv,False,,Other sections
+BLOCK.csv,False,,All tags
+BLOCK.csv,False,,KSB 2026
+BLOCK.csv,False,,Kaspersky ICS CERT
+BLOCK.csv,False,,IT threat evolution in Q2 2026. Non-mobile statistics
+BLOCK.csv,False,,10 Aug 2026
+BLOCK.csv,False,,minute read
+BLOCK.csv,False,,AMR
+BLOCK.csv,False,,Table of Contents
+BLOCK.csv,False,,Quarterly figures
+BLOCK.csv,False,,Ransomware Quarterly trends and highlights Threat actor disruption Vulnerabilities and attacks The most prolific groups Number of new ransomware variants Number of users attacked by ransomware Trojans TOP 10 countries and territories attacked by ransomware Trojans TOP 10 most common families of ransomware Trojans
+BLOCK.csv,False,,Ransomware
+BLOCK.csv,False,,Quarterly trends and highlights Threat actor disruption Vulnerabilities and attacks
+BLOCK.csv,False,,Quarterly trends and highlights
+BLOCK.csv,False,,Threat actor disruption
+BLOCK.csv,False,,Vulnerabilities and attacks
+BLOCK.csv,False,,The most prolific groups
+BLOCK.csv,False,,Number of new ransomware variants
+BLOCK.csv,False,,Number of users attacked by ransomware Trojans
+BLOCK.csv,False,,TOP 10 countries and territories attacked by ransomware Trojans
+BLOCK.csv,False,,TOP 10 most common families of ransomware Trojans
+BLOCK.csv,False,,Miners Number of new miner variants Number of users attacked by miners TOP 10 countries and territories attacked by miners
+BLOCK.csv,False,,Miners
+BLOCK.csv,False,,Number of new miner variants
+BLOCK.csv,False,,Number of users attacked by miners
+BLOCK.csv,False,,TOP 10 countries and territories attacked by miners
+BLOCK.csv,False,,Attacks on macOS Quarterly highlights TOP 20 threats to macOS TOP 10 countries and territories by share of attacked users
+BLOCK.csv,False,,Attacks on macOS
+BLOCK.csv,False,,Quarterly highlights
+BLOCK.csv,False,,TOP 20 threats to macOS
+BLOCK.csv,False,,TOP 10 countries and territories by share of attacked users
+BLOCK.csv,False,,IoT threat statistics TOP 10 threats delivered to IoT devices Attacks on IoT honeypots
+BLOCK.csv,False,,IoT threat statistics
+BLOCK.csv,False,,TOP 10 threats delivered to IoT devices
+BLOCK.csv,False,,Attacks on IoT honeypots
+BLOCK.csv,False,,Attacks via web resources TOP 10 countries and territories that served as sources of web-based attacks Countries and territories where users faced the greatest risk of online infection
+BLOCK.csv,False,,Attacks via web resources
+BLOCK.csv,False,,TOP 10 countries and territories that served as sources of web-based attacks
+BLOCK.csv,False,,Countries and territories where users faced the greatest risk of online infection
+BLOCK.csv,False,,Local threats Countries and territories where users faced the highest risk of local infection
+BLOCK.csv,False,,Local threats
+BLOCK.csv,False,,Countries and territories where users faced the highest risk of local infection
+BLOCK.csv,False,,Authors
+BLOCK.csv,False,,IT threat evolution in Q2 2026. Non-mobile statistics IT threat evolution in Q2 2026. Mobile statistics
+BLOCK.csv,False,,IT threat evolution in Q2 2026. Mobile statistics
+BLOCK.csv,False,,The statistics in this report are based on detection verdicts returned by Kaspersky products unless otherwise stated. The information was provided by Kaspersky users who consented to sharing statistical data.
+BLOCK.csv,False,,In Q2 2026:
+BLOCK.csv,False,,Kaspersky products blocked nearly 400 million attacks that originated with various online resources.
+BLOCK.csv,False,,Web Anti-Virus responded to 52 million unique links.
+BLOCK.csv,False,,File Anti-Virus blocked more than 16 million malicious and potentially unwanted objects.
+BLOCK.csv,False,,There were 2538 new ransomware variants discovered.
+BLOCK.csv,False,,"More than 71,000 users experienced ransomware attacks."
+BLOCK.csv,True,15%,15% of all ransomware victims whose data was published on threat actors’ data leak sites (DLS) were attacked by Qilin.
+BLOCK.csv,False,,"More than 213,000 users were targeted by miners."
+BLOCK.csv,False,,"Microsoft has dismantled an illicit malware-signing service used by ransomware operators. Microsoft’s Digital Crimes Unit has shut down a malware-signing-as-a-service (MSaaS) operation run by the threat group Fox Tempest. The illicit service abused the Microsoft Artifact Signing platform to generate digital signature certificates for malicious software. Malware signed by these certificates was observed in campaigns conducted by such ransomware groups as Rhysida, Akira, INC, Qilin, and BlackByte. The service was also leveraged by operators of the Oyster loader as well as the Lumma and Vidar infostealers. To disrupt the operation, Microsoft seized the domain used by the MSaaS platform, revoked all associated certificates, and disabled the related accounts. Additionally, the company filed a lawsuit against Fox Tempest."
+BLOCK.csv,False,,dismantled
+BLOCK.csv,False,,"CISA has confirmed that a Windows vulnerability known as BlueHammer is actively being exploited in ransomware attacks. On April 22, the agency updated its Known Exploited Vulnerabilities (KEV) catalog to note the ongoing ransomware exploitation of CVE-2026-33825. The local privilege escalation flaw in Microsoft Defender was originally disclosed earlier in April. Although Microsoft released a fix on April 14, unpatched systems remain vulnerable. CISA did not disclose further details or attribute the attacks to specific threat groups."
+BLOCK.csv,False,,confirmed
+BLOCK.csv,False,,updated
+BLOCK.csv,False,,"Check Point has linked zero-day exploitation of CVE-2026-50751 to the Qilin ransomware group. The critical vulnerability affects Check Point Remote Access VPN and Mobile Access. Attackers began exploiting the flaw as a zero-day on May 7, with activity spiking sharply in early June. While several dozen organizations have been targeted, at least one incident has been definitively tied to Qilin. Check Point also disclosed a related certificate validation flaw (CVE-2026-50752) that affects site-to-site VPN connections relying on the legacy IKEv1 key exchange protocol."
+BLOCK.csv,False,,linked
+BLOCK.csv,False,,"Researchers assess with high confidence that the PayoutsKing group is leveraging the legitimate QEMU emulator to deploy hidden, Alpine Linux-based virtual machines on compromised hosts. Because security solutions often lack visibility inside virtualized environments, the threat actors use this technique to evade detection. Inside the VM image, the operators deploy various tools — such as credential theft software — and configure the virtual machine as a backdoor managed via a reverse SSH tunnel to their command-and-control infrastructure. While the technique is not new, and we’ve detailed it before , it remains relatively rare in ransomware attacks."
+BLOCK.csv,False,,assess
+BLOCK.csv,False,,detailed it before
+BLOCK.csv,True,"14.57%, 7.80%, 6.88%",This section highlights the most prolific ransomware gangs by number of victims added to each group’s DLS. Qilin reclaimed the top spot (accounting for 14.57% of total listings) after placing second last quarter. It is followed by the Akira ransomware (7.80%) and the DragonForce RaaS group (6.88%).
+BLOCK.csv,False,,Number of each group’s victims according to its DLS as a percentage of all groups’ victims published on all the DLSs under review during the reporting period ( download )
+BLOCK.csv,False,,download
+BLOCK.csv,False,,"In Q2, Kaspersky solutions detected four new ransomware families and 2538 new modifications. This signals a continued stabilization following spikes seen in Q1 and Q4 of last year."
+BLOCK.csv,False,,"Number of new ransomware modifications, Q2 2025 — Q2 2026 ( download )"
+BLOCK.csv,False,,"Our solutions protected a total of 71,860 unique users from ransomware during Q2. Ransomware activity peaked in April, with 31,206 targeted users recorded during that month."
+BLOCK.csv,False,,"Number of unique users attacked by ransomware Trojans, Q2 2026 ( download )"
+BLOCK.csv,False,,"* Excluded are countries and territories with relatively few (under 50,000) Kaspersky users. ** Unique users whose computers were attacked by ransomware Trojans as a percentage of all unique users of Kaspersky products in the country/territory."
+BLOCK.csv,False,,* Unique Kaspersky users attacked by the specific ransomware Trojan family as a percentage of all unique users attacked by this type of threat.
+BLOCK.csv,False,,"In Q2 2026, Kaspersky solutions detected 6067 new miner variants, almost twice the number for the previous reporting period."
+BLOCK.csv,False,,"Number of new miner modifications, Q2 2026 ( download )"
+BLOCK.csv,False,,"In Q2, we detected attacks using miner programs on the computers of 213,003 unique Kaspersky users worldwide."
+BLOCK.csv,False,,"Number of unique users attacked by miners, Q2 2026 ( download )"
+BLOCK.csv,False,,"* Excluded are countries and territories with relatively few (under 50,000) Kaspersky users. ** Unique users whose computers were attacked by miners as a percentage of all unique users of Kaspersky products in the country/territory."
+BLOCK.csv,False,,"In April, Aikido researchers reported a new attack by the GlassWorm stealer, which was distributed via malicious IDE extensions on the Open VSX Registry. The payload operated by installing a secondary malicious extension across all installed IDE environments on the host machine. Ultimately, this second-stage implant exfiltrated crypto wallet data, environment variables, and other secrets. It also installed a RAT on the infected device."
+BLOCK.csv,False,,reported
+BLOCK.csv,False,,"In May, Socket researchers uncovered a supply chain compromise involving the popular npm package art-template. As a result of the breach, the weaponized package injected the Coruna exploit kit into web applications it was used to build. Coruna targets iOS devices."
+BLOCK.csv,False,,Socket researchers uncovered
+BLOCK.csv,False,,Coruna
+BLOCK.csv,False,,"In June, Palo Alto Networks’ Unit 42 discovered FlutterShell, a new backdoor family that targets macOS devices. Developed with the Flutter framework, the malware leverages the WebView engine to load web pages that contain malicious JavaScript. On the client side, the backdoor registers bridge functions invoked by the loaded JavaScript that allow threat actors to execute arbitrary payloads on the victim’s device. Notably, the malicious applications successfully passed Apple notarization . Although the specific samples analyzed functioned primarily as adware, the underlying architecture permits the delivery of far more sophisticated malicious payloads."
+BLOCK.csv,False,,discovered
+BLOCK.csv,False,,Apple notarization
+BLOCK.csv,False,,* Unique users who encountered this malware as a percentage of all attacked users of Kaspersky security solutions for macOS ( download )
+BLOCK.csv,False,,* Data for the previous quarter may differ slightly from previously published data due to some verdicts being retrospectively revised.
+BLOCK.csv,False,,"Detections of PasivRobber spyware continued their downward trend. Meanwhile, adware and traffic-routing utilities (categorized as NetTool) rose to the top of the rankings. Additionally, Q2 saw a noticeable spike in detections for the DirtyCow exploit frequently leveraged for iPhone jailbreaking."
+BLOCK.csv,False,,* Unique users who encountered threats to macOS as a percentage of all unique Kaspersky users in the country/territory.
+BLOCK.csv,False,,This section presents statistics on attacks targeting Kaspersky IoT honeypots. The geographic data on attack sources is based on the IP addresses of attacking devices.
+BLOCK.csv,False,,"In Q2 2026, the breakdown of attacking devices and sessions that targeted Kaspersky honeypots by protocol was as follows:"
+BLOCK.csv,False,,Distribution of attacked services by number of unique IP addresses of attacking devices ( download )
+BLOCK.csv,False,,The share of SSH attacks saw a slight uptick compared to the previous quarter.
+BLOCK.csv,False,,Distribution of cybercriminal sessions in Kaspersky honeypots ( download )
+BLOCK.csv,False,,"Share of each threat delivered to an infected device as a result of a successful attack, out of the total number of threats delivered ( download )"
+BLOCK.csv,False,,"As is typically the case, Mirai botnet variants continue to dominate the IoT threat landscape. Activity of another prominent botnet, Prometei, also saw an increase."
+BLOCK.csv,False,,"the Netherlands, Germany, and The United States accounted for the highest proportions of SSH-based attacks during this period. While the top three countries remained the same as last quarter, their relative rankings shifted."
+BLOCK.csv,False,,"The percentage of Telnet-based attacks originating from Pakistan continued to climb, knocking China down to second place."
+BLOCK.csv,False,,"The statistics in this section are based on detection verdicts by Web Anti-Virus, which protects users when suspicious objects are downloaded from malicious or infected web pages. These malicious pages are purposefully created by cybercriminals. Websites that host user-generated content, such as message boards, as well as compromised legitimate sites, can become infected."
+BLOCK.csv,False,,"The following statistics show the distribution by country/territory of the sources of internet attacks blocked by Kaspersky products on user computers (web pages redirecting to exploits, sites containing exploits and other malware, botnet C&C centers, and so on). One or more web-based attacks could originate from each unique host."
+BLOCK.csv,False,,"To determine the geographic source of web attacks, we matched the domain name with the real IP address where the domain is hosted, then identified the geographic location of that IP address (GeoIP)."
+BLOCK.csv,False,,"In Q2 2026, Kaspersky solutions blocked 399,312,961 attacks launched from internet resources worldwide. Web Anti-Virus was triggered by 52,850,592 unique URLs."
+BLOCK.csv,False,,"Web-based attacks by country/territory, Q1 2026 ( download )"
+BLOCK.csv,False,,"To assess the risk of malware infection via the internet for users’ computers in different countries and territories, we calculated the share of Kaspersky users in each location on whose computers Web Anti-Virus was triggered during the reporting period. The resulting data provides an indication of the aggressiveness of the environment in which computers operate in different countries and territories."
+BLOCK.csv,False,,"This ranked list includes only attacks by malicious objects classified as Malware. Our calculations leave out Web Anti-Virus detections of potentially dangerous or unwanted programs, such as RiskTool or adware."
+BLOCK.csv,False,,"* Excluded are countries and territories with relatively few (under 10,000) Kaspersky product users. ** Unique users targeted by web-based Malware attacks as a percentage of all unique users of Kaspersky products in the country/territory."
+BLOCK.csv,False,,"Statistics on local infections of user computers are an important indicator. They include objects that penetrated the target computer by infecting files or removable media, or initially made their way onto the computer in non-open form. Examples of the latter are programs in complex installers and encrypted files."
+BLOCK.csv,False,,"Data in this section is based on analyzing statistics produced by anti-virus scans of files on the hard drive at the moment they were created or accessed, and the results of scanning removable storage media. The statistics are based on detection verdicts from the On-Access Scan (OAS) and On-Demand Scan (ODS) modules of File Anti-Virus and include detections of malicious programs located on user computers or removable media connected to the computers, such as flash drives, camera memory cards, phones, or external hard drives."
+BLOCK.csv,False,,"In Q2 2026, our File Anti-Virus detected 16,986,351 malicious and potentially unwanted objects."
+BLOCK.csv,False,,"For each country and territory, we calculated the percentage of Kaspersky users whose computers had the File Anti-Virus triggered at least once during the reporting period. These statistics reflect the level of personal computer infection in different countries."
+BLOCK.csv,False,,"Note that this ranked list includes only attacks by malicious objects classified as Malware. Our calculations leave out File Anti-Virus detections of potentially dangerous or unwanted programs, such as RiskTool or adware."
+BLOCK.csv,False,,"* Excluded are countries and territories with relatively few (under 10,000) Kaspersky users. ** Unique users on whose computers Malware local threats were blocked, as a percentage of all unique users of Kaspersky products in the country/territory."
+BLOCK.csv,True,10.78%,Russia scored 10.78% in these rankings.
+BLOCK.csv,False,,Linux
+BLOCK.csv,False,,Microsoft Windows
+BLOCK.csv,False,,Malware Statistics
+BLOCK.csv,False,,Apple MacOS
+BLOCK.csv,False,,Antivirus Technologies
+BLOCK.csv,False,,Trojan
+BLOCK.csv,False,,Internet of Things
+BLOCK.csv,False,,Mirai
+BLOCK.csv,False,,RaaS
+BLOCK.csv,False,,Honeypot
+BLOCK.csv,False,,Miner
+BLOCK.csv,False,,Trojan-Spy
+BLOCK.csv,False,,SSH
+BLOCK.csv,False,,RAT
+BLOCK.csv,False,,Your email address will not be published. Required fields are marked *
+BLOCK.csv,False,,Your email address will not be published.
+BLOCK.csv,False,,Required fields are marked *
+BLOCK.csv,False,,*
+BLOCK.csv,False,,Name *
+BLOCK.csv,False,,Email *
+BLOCK.csv,False,,Cancel
+BLOCK.csv,False,,Δ
+BLOCK.csv,False,,This site uses Akismet to reduce spam. Learn how your comment data is processed.
+BLOCK.csv,False,,Learn how your comment data is processed.
+BLOCK.csv,False,,GReAT webinars
+BLOCK.csv,False,,GReAT Ideas. Balalaika Edition
+BLOCK.csv,False,,Boris Larin
+BLOCK.csv,False,,Denis Legezo
+BLOCK.csv,False,,GReAT Ideas. Green Tea Edition
+BLOCK.csv,False,,John Hultquist
+BLOCK.csv,False,,Brian Bartholomew
+BLOCK.csv,False,,Suguru Ishimaru
+BLOCK.csv,False,,Vitaly Kamluk
+BLOCK.csv,False,,Seongsu Park
+BLOCK.csv,False,,Yusuke Niwa
+BLOCK.csv,False,,Motohiko Sato
+BLOCK.csv,False,,GReAT Ideas. Powered by SAS: malware attribution and next-gen IoT honeypots
+BLOCK.csv,False,,Marco Preuss
+BLOCK.csv,False,,Costin Raiu
+BLOCK.csv,False,,Kurt Baumgartner
+BLOCK.csv,False,,Dan Demeter
+BLOCK.csv,False,,Yaroslav Shmelev
+BLOCK.csv,False,,GReAT Ideas. Powered by SAS: threat actors advance on new fronts
+BLOCK.csv,False,,Ivan Kwiatkowski
+BLOCK.csv,False,,Maher Yamout
+BLOCK.csv,False,,Noushin Shabab
+BLOCK.csv,False,,Pierre Delcher
+BLOCK.csv,False,,Félix Aime
+BLOCK.csv,False,,Giampaolo Dedola
+BLOCK.csv,False,,Santiago Pontiroli
+BLOCK.csv,False,,GReAT Ideas. Powered by SAS: threat hunting and new techniques
+BLOCK.csv,False,,Dmitry Bestuzhev
+BLOCK.csv,False,,Ariel Jungheit
+BLOCK.csv,False,,Fabio Assolini
+BLOCK.csv,False,,From the same authors
+BLOCK.csv,False,,Kaspersky Security Bulletin 2026. Statistics
+BLOCK.csv,False,,IT threat evolution in Q3 2026. Non-mobile statistics
+BLOCK.csv,False,,IT threat evolution in Q1 2026. Non-mobile statistics
+BLOCK.csv,False,,Kaspersky Security Bulletin 2025. Statistics
+BLOCK.csv,False,,IT threat evolution in Q3 2025. Non-mobile statistics
+BLOCK.csv,False,,In the same category
+BLOCK.csv,False,,IT threat evolution in Q3 2026. Mobile statistics
+BLOCK.csv,False,,IT threat evolution in Q1 2026. Mobile statistics
+BLOCK.csv,False,,Latest Posts
+BLOCK.csv,False,,The cloud’s External layer: how pentesters cross the first trust boundary
+BLOCK.csv,False,,Matvey Bukhtoyarov
+BLOCK.csv,False,,Kaspersky Security Services
+BLOCK.csv,False,,How we use ML tools to detect lateral movement
+BLOCK.csv,False,,Dmitry Anikin
+BLOCK.csv,False,,Denis Kulik
+BLOCK.csv,False,,Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)
+BLOCK.csv,False,,Latest Webinars
+BLOCK.csv,False,,Cyberthreat talks
+BLOCK.csv,False,,58 min
+BLOCK.csv,False,,OverDDoSe: Inside the DDoS-for-hire market
+BLOCK.csv,False,,Joao Brandao
+BLOCK.csv,False,,Kseniya Kudasheva
+BLOCK.csv,False,,Technologies and services
+BLOCK.csv,False,,67 min
+BLOCK.csv,False,,Building trusted cybersecurity for government
+BLOCK.csv,False,,Anderson Gontijo
+BLOCK.csv,False,,Hashim Geoffrey
+BLOCK.csv,False,,Yuri Kharlamov
+BLOCK.csv,False,,Trainings and workshops
+BLOCK.csv,False,,SOC maturity model. What suits your business the most?
+BLOCK.csv,False,,Roman Nazarov
+BLOCK.csv,False,,Mateus Salgado
+BLOCK.csv,False,,45 min
+BLOCK.csv,False,,From easy target to ready business: A practical SMB cybersecurity guide
+BLOCK.csv,False,,Igor Kuznetsov
+BLOCK.csv,False,,Maria Stepina
+BLOCK.csv,False,,Reports
+BLOCK.csv,False,,Operation ShadowCloud: cloud service–based backdoors targeting government networks in Asia and Africa. Part 2
+BLOCK.csv,False,,"In part 2 of our analysis of the recently uncovered Operation ShadowCloud, we discuss the GraphDoor backdoor, additional plug-ins, and technical attribution."
+BLOCK.csv,False,,Operation ShadowCloud: cloud service–based backdoors targeting government networks in Asia and Africa. Part 1
+BLOCK.csv,False,,"In part 1 of our analysis of the recently uncovered Operation ShadowCloud, we discuss the initial infection stage, the GitDoor backdoor using GitHub as a C2, and the shellcode families it loads."
+BLOCK.csv,False,,Mirage Kitten targeting aviation and FinTech sectors across the Middle East and Africa with a new malware set
+BLOCK.csv,False,,Kaspersky researchers have discovered new Mirage Kitten attacks using previously undocumented malware families: NodeRabbit in Node.js and PollCat in JavaScript.
+BLOCK.csv,False,,APT group HoneyMyte upgrades CoolClient: the backdoor gets a kernel-level Windows rootkit
+BLOCK.csv,False,,"Our experts discovered a new CoolClient backdoor variant with a kernel-mode rootkit driver that hides malicious processes, files, and network connections from security tools and threat analysts."
+BLOCK.csv,False,,© 2026 AO Kaspersky Lab. All Rights Reserved. Registered trademarks and service marks are the property of their respective owners.
+BLOCK.csv,False,,Privacy Policy
+BLOCK.csv,False,,Terms of use
+BLOCK.csv,False,,License Agreement
+BLOCK.csv,False,,Cookies
+html_<p>,False,,Solutions for:
+html_<li>,False,,Home Products
+html_<li>,False,,Small Business 1-50 employees
+html_<li>,False,,Medium Business 51-999 employees
+html_<li>,False,,Enterprise 1000+ employees
+html_<li>,False,,CompanyAccount Get In Touch Dark mode off English Russian Spanish Brazil
+html_<li>,False,,Get In Touch Dark mode off English Russian Spanish Brazil
+html_<li>,False,,Dark mode off English Russian Spanish Brazil
+html_<li>,False,,English Russian Spanish Brazil
+html_<li>,False,,Russian
+html_<li>,False,,Spanish
+html_<li>,False,,Brazil
+html_<li>,False,,Internet of Things & Embedded Security Learn More Internet of Things & Embedded Security Industrial Cybersecurity Learn More Industrial Cybersecurity Fraud Prevention Learn More Fraud Prevention KasperskyOS-based solutions Learn More KasperskyOS-based solutions Other solutions Kaspersky for Security Operations Center Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace
+html_<li>,False,,Internet of Things & Embedded Security Learn More Internet of Things & Embedded Security Industrial Cybersecurity Learn More Industrial Cybersecurity Fraud Prevention Learn More Fraud Prevention KasperskyOS-based solutions Learn More KasperskyOS-based solutions
+html_<p>,False,,Learn More Internet of Things & Embedded Security
+html_<li>,False,,Industrial Cybersecurity Learn More Industrial Cybersecurity Fraud Prevention Learn More Fraud Prevention KasperskyOS-based solutions Learn More KasperskyOS-based solutions
+html_<p>,False,,Learn More Industrial Cybersecurity
+html_<li>,False,,Fraud Prevention Learn More Fraud Prevention KasperskyOS-based solutions Learn More KasperskyOS-based solutions
+html_<p>,False,,Learn More Fraud Prevention
+html_<li>,False,,KasperskyOS-based solutions Learn More KasperskyOS-based solutions
+html_<p>,False,,Learn More KasperskyOS-based solutions
+html_<li>,False,,Other solutions Kaspersky for Security Operations Center Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace
+html_<li>,False,,Kaspersky for Security Operations Center Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace
+html_<li>,False,,Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace
+html_<li>,False,,Kaspersky Secure Remote Workspace
+html_<li>,False,,National Cybersecurity Learn More National Cybersecurity Industrial Cybersecurity Learn More Industrial Cybersecurity Finance Services Cybersecurity Learn More Finance Services Cybersecurity Healthcare Cybersecurity Learn More Healthcare Cybersecurity Transportation Cybersecurity Learn More Transportation Cybersecurity Retail Cybersecurity Learn More Retail Cybersecurity Other Industries Telecom Cybersecurity View all
+html_<li>,False,,National Cybersecurity Learn More National Cybersecurity Industrial Cybersecurity Learn More Industrial Cybersecurity Finance Services Cybersecurity Learn More Finance Services Cybersecurity Healthcare Cybersecurity Learn More Healthcare Cybersecurity Transportation Cybersecurity Learn More Transportation Cybersecurity Retail Cybersecurity Learn More Retail Cybersecurity
+html_<p>,False,,Learn More National Cybersecurity
+html_<li>,False,,Industrial Cybersecurity Learn More Industrial Cybersecurity Finance Services Cybersecurity Learn More Finance Services Cybersecurity Healthcare Cybersecurity Learn More Healthcare Cybersecurity Transportation Cybersecurity Learn More Transportation Cybersecurity Retail Cybersecurity Learn More Retail Cybersecurity
+html_<li>,False,,Finance Services Cybersecurity Learn More Finance Services Cybersecurity Healthcare Cybersecurity Learn More Healthcare Cybersecurity Transportation Cybersecurity Learn More Transportation Cybersecurity Retail Cybersecurity Learn More Retail Cybersecurity
+html_<p>,False,,Learn More Finance Services Cybersecurity
+html_<li>,False,,Healthcare Cybersecurity Learn More Healthcare Cybersecurity Transportation Cybersecurity Learn More Transportation Cybersecurity Retail Cybersecurity Learn More Retail Cybersecurity
+html_<p>,False,,Learn More Healthcare Cybersecurity
+html_<li>,False,,Transportation Cybersecurity Learn More Transportation Cybersecurity Retail Cybersecurity Learn More Retail Cybersecurity
+html_<p>,False,,Learn More Transportation Cybersecurity
+html_<li>,False,,Retail Cybersecurity Learn More Retail Cybersecurity
+html_<p>,False,,Learn More Retail Cybersecurity
+html_<li>,False,,Other Industries Telecom Cybersecurity View all
+html_<li>,False,,Telecom Cybersecurity View all
+html_<li>,False,,View all
+html_<p>,False,,"Learn More <figure><img alt="""" src=""https://media.kasperskydaily.com/wp-content/uploads/sites/92/2024/04/10052437/k_Next_RGB_black_icon.png""></figure>Kaspersky Next <small class=""label-inline red"">NEW!</small>"
+html_<p>,False,,"Learn More <span class=""surtitle"">Kaspersky</span>XDR"
+html_<p>,False,,"Learn More <span class=""surtitle"">Kaspersky</span>Endpoint Security for Business"
+html_<p>,False,,"Learn More <span class=""surtitle"">Kaspersky</span>EDR Expert"
+html_<p>,False,,"Learn More <span class=""surtitle"">Kaspersky</span>EDR Optimum"
+html_<p>,False,,"Learn More <span class=""surtitle"">Kaspersky</span>Anti Targeted Attack Platform"
+html_<li>,False,,"Kaspersky Hybrid Cloud Security Learn More <span class=""surtitle"">Kaspersky</span>Hybrid Cloud Security Kaspersky SD-WAN Learn More <span class=""surtitle"">Kaspersky</span>SD-WAN Kaspersky Industrial CyberSecurity Learn More <span class=""surtitle"">Kaspersky</span>Industrial CyberSecurity Kaspersky Container Security Learn More <span class=""surtitle"">Kaspersky</span>Container Security"
+html_<p>,False,,"Learn More <span class=""surtitle"">Kaspersky</span>Hybrid Cloud Security"
+html_<li>,False,,"Kaspersky SD-WAN Learn More <span class=""surtitle"">Kaspersky</span>SD-WAN Kaspersky Industrial CyberSecurity Learn More <span class=""surtitle"">Kaspersky</span>Industrial CyberSecurity Kaspersky Container Security Learn More <span class=""surtitle"">Kaspersky</span>Container Security"
+html_<p>,False,,"Learn More <span class=""surtitle"">Kaspersky</span>SD-WAN"
+html_<li>,False,,"Kaspersky Industrial CyberSecurity Learn More <span class=""surtitle"">Kaspersky</span>Industrial CyberSecurity Kaspersky Container Security Learn More <span class=""surtitle"">Kaspersky</span>Container Security"
+html_<p>,False,,"Learn More <span class=""surtitle"">Kaspersky</span>Industrial CyberSecurity"
+html_<li>,False,,"Kaspersky Container Security Learn More <span class=""surtitle"">Kaspersky</span>Container Security"
+html_<p>,False,,"Learn More <span class=""surtitle"">Kaspersky</span>Container Security"
+html_<li>,False,,Other Products Kaspersky Security for Internet Gateway Kaspersky Embedded Systems Security Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace Kaspersky Security for Mail Server View All
+html_<li>,False,,Kaspersky Security for Internet Gateway Kaspersky Embedded Systems Security Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace Kaspersky Security for Mail Server View All
+html_<li>,False,,Kaspersky Embedded Systems Security Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace Kaspersky Security for Mail Server View All
+html_<li>,False,,Kaspersky IoT Infrastructure Security Kaspersky Secure Remote Workspace Kaspersky Security for Mail Server View All
+html_<li>,False,,Kaspersky Secure Remote Workspace Kaspersky Security for Mail Server View All
+html_<li>,False,,Kaspersky Security for Mail Server View All
+html_<li>,False,,View All
+html_<p>,False,,"Learn More <span class=""surtitle"">Kaspersky</span>Cybersecurity Services"
+html_<p>,False,,"Learn More <span class=""surtitle"">Kaspersky</span>Security Awareness"
+html_<p>,False,,"Learn More <span class=""surtitle"">Kaspersky</span>Premium Support"
+html_<li>,False,,"Kaspersky Threat Intelligence Learn More <span class=""surtitle"">Kaspersky</span>Threat Intelligence Kaspersky Managed Detection and Response Learn More <span class=""surtitle"">Kaspersky</span>Managed Detection and Response Kaspersky Compromise Assessment Learn More <span class=""surtitle"">Kaspersky</span>Compromise Assessment Kaspersky SOC Consulting Learn More <span class=""surtitle"">Kaspersky</span>SOC Consulting"
+html_<p>,False,,"Learn More <span class=""surtitle"">Kaspersky</span>Threat Intelligence"
+html_<li>,False,,"Kaspersky Managed Detection and Response Learn More <span class=""surtitle"">Kaspersky</span>Managed Detection and Response Kaspersky Compromise Assessment Learn More <span class=""surtitle"">Kaspersky</span>Compromise Assessment Kaspersky SOC Consulting Learn More <span class=""surtitle"">Kaspersky</span>SOC Consulting"
+html_<p>,False,,"Learn More <span class=""surtitle"">Kaspersky</span>Managed Detection and Response"
+html_<li>,False,,"Kaspersky Compromise Assessment Learn More <span class=""surtitle"">Kaspersky</span>Compromise Assessment Kaspersky SOC Consulting Learn More <span class=""surtitle"">Kaspersky</span>SOC Consulting"
+html_<p>,False,,"Learn More <span class=""surtitle"">Kaspersky</span>Compromise Assessment"
+html_<li>,False,,"Kaspersky SOC Consulting Learn More <span class=""surtitle"">Kaspersky</span>SOC Consulting"
+html_<p>,False,,"Learn More <span class=""surtitle"">Kaspersky</span>SOC Consulting"
+html_<li>,False,,Other Services Kaspersky Professional Services Kaspersky Incident Response Kaspersky Cybersecurity Training View All
+html_<li>,False,,Kaspersky Professional Services Kaspersky Incident Response Kaspersky Cybersecurity Training View All
+html_<li>,False,,Kaspersky Incident Response Kaspersky Cybersecurity Training View All
+html_<li>,False,,Kaspersky Cybersecurity Training View All
+html_<li>,False,,Resource Center Case Studies White Papers Datasheets Technologies MITRE ATT&CK About Us Transparency Corporate News Press Center Careers Sponsorship Policy Blog Contacts GDPR
+html_<li>,False,,Case Studies White Papers Datasheets Technologies MITRE ATT&CK
+html_<li>,False,,White Papers Datasheets Technologies MITRE ATT&CK
+html_<li>,False,,Datasheets Technologies MITRE ATT&CK
+html_<li>,False,,Technologies MITRE ATT&CK
+html_<li>,False,,MITRE ATT&CK
+html_<li>,False,,About Us Transparency Corporate News Press Center Careers Sponsorship Policy Blog Contacts GDPR
+html_<li>,False,,Transparency Corporate News Press Center Careers Sponsorship Policy Blog Contacts
+html_<li>,False,,Corporate News Press Center Careers Sponsorship Policy Blog Contacts
+html_<li>,False,,Press Center Careers Sponsorship Policy Blog Contacts
+html_<li>,False,,Careers Sponsorship Policy Blog Contacts
+html_<li>,False,,Sponsorship Policy Blog Contacts
+html_<li>,False,,Policy Blog Contacts
+html_<li>,False,,Contacts
+html_<li>,False,,Dark mode off
+html_<li>,False,,Securelist menu
+html_<li>,False,,Personal My Kaspersky Renew your product Update your product Customer support Business KSOS portal Kaspersky Business Hub Technical Support Knowledge Base Renew License
+html_<li>,False,,My Kaspersky Renew your product Update your product Customer support
+html_<li>,False,,Renew your product Update your product Customer support
+html_<li>,False,,Update your product Customer support
+html_<li>,False,,Customer support
+html_<li>,False,,Business KSOS portal Kaspersky Business Hub Technical Support Knowledge Base Renew License
+html_<li>,False,,KSOS portal Kaspersky Business Hub Technical Support Knowledge Base Renew License
+html_<li>,False,,Kaspersky Business Hub Technical Support Knowledge Base Renew License
+html_<li>,False,,Technical Support Knowledge Base Renew License
+html_<li>,False,,Knowledge Base Renew License
+html_<li>,False,,Renew License
+html_<li>,False,,Products Trials&Update Resource Center
+html_<li>,False,,Trials&Update Resource Center
+html_<li>,False,,Resource Center
+html_<li>,False,,Kaspersky Next Small Business (1-50 employees) Medium Business (51-999 employees) Enterprise (1000+ employees)
+html_<li>,False,,Small Business (1-50 employees) Medium Business (51-999 employees) Enterprise (1000+ employees)
+html_<li>,False,,Medium Business (51-999 employees) Enterprise (1000+ employees)
+html_<li>,False,,Enterprise (1000+ employees)
+html_<li>,False,,Threats Financial threats Mobile threats Web threats Secure environment (IoT) Vulnerabilities and exploits Spam and Phishing Industrial threats Categories APT reports Incidents Research Malware reports Spam and phishing reports Publications Kaspersky Security Bulletin Archive All Tags APT Logbook Webinars Statistics Encyclopedia Threats descriptions KSB 2021 About Us Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts Partners Find a Partner Partner Program
+html_<li>,False,,Financial threats Mobile threats Web threats Secure environment (IoT) Vulnerabilities and exploits Spam and Phishing Industrial threats
+html_<li>,False,,Mobile threats Web threats Secure environment (IoT) Vulnerabilities and exploits Spam and Phishing Industrial threats
+html_<li>,False,,Web threats Secure environment (IoT) Vulnerabilities and exploits Spam and Phishing Industrial threats
+html_<li>,False,,Secure environment (IoT) Vulnerabilities and exploits Spam and Phishing Industrial threats
+html_<li>,False,,Vulnerabilities and exploits Spam and Phishing Industrial threats
+html_<li>,False,,Spam and Phishing Industrial threats
+html_<li>,False,,Industrial threats
+html_<li>,False,,Categories APT reports Incidents Research Malware reports Spam and phishing reports Publications Kaspersky Security Bulletin Archive All Tags APT Logbook Webinars Statistics Encyclopedia Threats descriptions KSB 2021 About Us Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts Partners Find a Partner Partner Program
+html_<li>,False,,APT reports Incidents Research Malware reports Spam and phishing reports Publications Kaspersky Security Bulletin
+html_<li>,False,,Incidents Research Malware reports Spam and phishing reports Publications Kaspersky Security Bulletin
+html_<li>,False,,Research Malware reports Spam and phishing reports Publications Kaspersky Security Bulletin
+html_<li>,False,,Malware reports Spam and phishing reports Publications Kaspersky Security Bulletin
+html_<li>,False,,Spam and phishing reports Publications Kaspersky Security Bulletin
+html_<li>,False,,Publications Kaspersky Security Bulletin
+html_<li>,False,,Kaspersky Security Bulletin
+html_<li>,False,,Archive All Tags APT Logbook Webinars Statistics Encyclopedia Threats descriptions KSB 2021 About Us Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts Partners Find a Partner Partner Program
+html_<li>,False,,All Tags APT Logbook Webinars Statistics Encyclopedia Threats descriptions KSB 2021 About Us Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts Partners Find a Partner Partner Program
+html_<li>,False,,APT Logbook Webinars Statistics Encyclopedia Threats descriptions KSB 2021 About Us Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts Partners Find a Partner Partner Program
+html_<li>,False,,Webinars Statistics Encyclopedia Threats descriptions KSB 2021 About Us Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts Partners Find a Partner Partner Program
+html_<li>,False,,Statistics Encyclopedia Threats descriptions KSB 2021 About Us Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts Partners Find a Partner Partner Program
+html_<li>,False,,Encyclopedia Threats descriptions KSB 2021 About Us Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts Partners Find a Partner Partner Program
+html_<li>,False,,Threats descriptions KSB 2021 About Us Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts Partners Find a Partner Partner Program
+html_<li>,False,,KSB 2021 About Us Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts Partners Find a Partner Partner Program
+html_<li>,False,,About Us Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts Partners Find a Partner Partner Program
+html_<li>,False,,Company Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts
+html_<li>,False,,Transparency Corporate News Press Center Careers Sponsorships Policy Blog Contacts
+html_<li>,False,,Corporate News Press Center Careers Sponsorships Policy Blog Contacts
+html_<li>,False,,Press Center Careers Sponsorships Policy Blog Contacts
+html_<li>,False,,Careers Sponsorships Policy Blog Contacts
+html_<li>,False,,Sponsorships Policy Blog Contacts
+html_<li>,False,,Partners Find a Partner Partner Program
+html_<li>,False,,Find a Partner Partner Program
+html_<li>,False,,Partner Program
+html_<p>,False,,Threats
+html_<li>,False,,APT (Targeted attacks)
+html_<li>,False,,Secure environment (IoT)
+html_<li>,False,,Mobile threats
+html_<li>,False,,Financial threats
+html_<li>,False,,Spam and phishing
+html_<li>,False,,Web threats
+html_<li>,False,,Vulnerabilities and exploits
+html_<li>,False,,All threats
+html_<p>,False,,Categories
+html_<li>,False,,APT reports
+html_<li>,False,,Malware descriptions
+html_<li>,False,,Security Bulletin
+html_<li>,False,,Malware reports
+html_<li>,False,,Spam and phishing reports
+html_<li>,False,,Security technologies
+html_<li>,False,,Research
+html_<li>,False,,Publications
+html_<li>,False,,All categories
+html_<p>,False,,Other sections
+html_<li>,False,,Threat Response
+html_<li>,False,,All tags
+html_<li>,False,,Webinars
+html_<li>,False,,APT Logbook
+html_<li>,False,,Statistics
+html_<li>,False,,Encyclopedia
+html_<li>,False,,Threats descriptions
+html_<li>,False,,KSB 2026
+html_<li>,False,,Kaspersky ICS CERT
+html_<p>,False,,Malware reports
+html_<p>,False,,10 Aug 2026
+html_<p>,False,,minute read
+html_<p>,False,,Table of Contents
+html_<li>,False,,Quarterly figures
+html_<li>,False,,Ransomware Quarterly trends and highlights Threat actor disruption Vulnerabilities and attacks The most prolific groups Number of new ransomware variants Number of users attacked by ransomware Trojans TOP 10 countries and territories attacked by ransomware Trojans TOP 10 most common families of ransomware Trojans
+html_<li>,False,,Quarterly trends and highlights Threat actor disruption Vulnerabilities and attacks
+html_<li>,False,,Threat actor disruption
+html_<li>,False,,Vulnerabilities and attacks
+html_<li>,False,,The most prolific groups
+html_<li>,False,,Number of new ransomware variants
+html_<li>,False,,Number of users attacked by ransomware Trojans
+html_<li>,False,,TOP 10 countries and territories attacked by ransomware Trojans
+html_<li>,False,,TOP 10 most common families of ransomware Trojans
+html_<li>,False,,Miners Number of new miner variants Number of users attacked by miners TOP 10 countries and territories attacked by miners
+html_<li>,False,,Number of new miner variants
+html_<li>,False,,Number of users attacked by miners
+html_<li>,False,,TOP 10 countries and territories attacked by miners
+html_<li>,False,,Attacks on macOS Quarterly highlights TOP 20 threats to macOS TOP 10 countries and territories by share of attacked users
+html_<li>,False,,Quarterly highlights
+html_<li>,False,,TOP 20 threats to macOS
+html_<li>,False,,TOP 10 countries and territories by share of attacked users
+html_<li>,False,,IoT threat statistics TOP 10 threats delivered to IoT devices Attacks on IoT honeypots
+html_<li>,False,,TOP 10 threats delivered to IoT devices
+html_<li>,False,,Attacks on IoT honeypots
+html_<li>,False,,Attacks via web resources TOP 10 countries and territories that served as sources of web-based attacks Countries and territories where users faced the greatest risk of online infection
+html_<li>,False,,TOP 10 countries and territories that served as sources of web-based attacks
+html_<li>,False,,Countries and territories where users faced the greatest risk of online infection
+html_<li>,False,,Local threats Countries and territories where users faced the highest risk of local infection
+html_<li>,False,,Countries and territories where users faced the highest risk of local infection
+html_<p>,False,,Authors
+html_<p>,False,,IT threat evolution in Q2 2026. Non-mobile statistics IT threat evolution in Q2 2026. Mobile statistics
+html_<p>,False,,The statistics in this report are based on detection verdicts returned by Kaspersky products unless otherwise stated. The information was provided by Kaspersky users who consented to sharing statistical data.
+html_<p>,False,,In Q2 2026:
+html_<li>,False,,Kaspersky products blocked nearly 400 million attacks that originated with various online resources.
+html_<li>,False,,Web Anti-Virus responded to 52 million unique links.
+html_<li>,False,,File Anti-Virus blocked more than 16 million malicious and potentially unwanted objects.
+html_<li>,False,,There were 2538 new ransomware variants discovered.
+html_<li>,False,,"More than 71,000 users experienced ransomware attacks."
+html_<li>,True,15%,15% of all ransomware victims whose data was published on threat actors’ data leak sites (DLS) were attacked by Qilin.
+html_<li>,False,,"More than 213,000 users were targeted by miners."
+html_<p>,True,"14.57%, 7.80%, 6.88%",This section highlights the most prolific ransomware gangs by number of victims added to each group’s DLS. Qilin reclaimed the top spot (accounting for 14.57% of total listings) after placing second last quarter. It is followed by the Akira ransomware (7.80%) and the DragonForce RaaS group (6.88%).
+html_<p>,False,,Number of each group’s victims according to its DLS as a percentage of all groups’ victims published on all the DLSs under review during the reporting period ( download )
+html_<p>,False,,"In Q2, Kaspersky solutions detected four new ransomware families and 2538 new modifications. This signals a continued stabilization following spikes seen in Q1 and Q4 of last year."
+html_<p>,False,,"Number of new ransomware modifications, Q2 2025 — Q2 2026 ( download )"
+html_<p>,False,,"Our solutions protected a total of 71,860 unique users from ransomware during Q2. Ransomware activity peaked in April, with 31,206 targeted users recorded during that month."
+html_<p>,False,,"Number of unique users attacked by ransomware Trojans, Q2 2026 ( download )"
+html_<tr>,False,,Country/territory* %**
+html_<td>,False,,Country/territory*
+html_<tr>,False,,1 South Korea 0.87
+html_<td>,False,,South Korea
+html_<tr>,False,,2 Pakistan 0.76
+html_<td>,False,,Pakistan
+html_<tr>,False,,3 China 0.71
+html_<td>,False,,China
+html_<tr>,False,,4 Libya 0.49
+html_<td>,False,,Libya
+html_<tr>,False,,5 Tajikistan 0.46
+html_<td>,False,,Tajikistan
+html_<tr>,False,,6 Turkmenistan 0.38
+html_<td>,False,,Turkmenistan
+html_<tr>,False,,7 Cameroon 0.38
+html_<td>,False,,Cameroon
+html_<tr>,False,,8 Indonesia 0.36
+html_<td>,False,,Indonesia
+html_<tr>,False,,9 Bangladesh 0.36
+html_<td>,False,,Bangladesh
+html_<tr>,False,,10 Mozambique 0.34
+html_<td>,False,,Mozambique
+html_<p>,False,,"* Excluded are countries and territories with relatively few (under 50,000) Kaspersky users. ** Unique users whose computers were attacked by ransomware Trojans as a percentage of all unique users of Kaspersky products in the country/territory."
+html_<tr>,False,,Name Verdict %*
+html_<td>,False,,Verdict
+html_<tr>,False,,1 (generic verdict) Trojan-Ransom.Win32.Gen 28.02
+html_<td>,False,,(generic verdict)
+html_<td>,False,,Trojan-Ransom.Win32.Gen
+html_<td>,False,,28.02
+html_<tr>,False,,2 WannaCry Trojan-Ransom.Win32.Wanna 7.14
+html_<td>,False,,WannaCry
+html_<td>,False,,Trojan-Ransom.Win32.Wanna
+html_<tr>,False,,3 (generic verdict) Trojan-Ransom.Win32.Crypren 6.27
+html_<td>,False,,Trojan-Ransom.Win32.Crypren
+html_<tr>,False,,4 (generic verdict) Trojan-Ransom.Win32.Agent 4.89
+html_<td>,False,,Trojan-Ransom.Win32.Agent
+html_<tr>,False,,5 (generic verdict) Trojan-Ransom.Win32.Encoder 4.65
+html_<td>,False,,Trojan-Ransom.Win32.Encoder
+html_<tr>,False,,6 (generic verdict) Trojan-Ransom.Python.Agent 3.07
+html_<td>,False,,Trojan-Ransom.Python.Agent
+html_<tr>,False,,7 (generic verdict) Trojan-Ransom.Win32.Crypmod 2.70
+html_<td>,False,,Trojan-Ransom.Win32.Crypmod
+html_<tr>,False,,8 (generic verdict) Trojan-Ransom.MSIL.Agent 2.45
+html_<td>,False,,Trojan-Ransom.MSIL.Agent
+html_<tr>,False,,9 PolyRansom/VirLock Virus.Win32.PolyRansom / Trojan-Ransom.Win32.PolyRansom 2.31
+html_<td>,False,,PolyRansom/VirLock
+html_<td>,False,,Virus.Win32.PolyRansom / Trojan-Ransom.Win32.PolyRansom
+html_<tr>,False,,10 (generic verdict) Trojan-Ransom.Win32.Phny 2.12
+html_<td>,False,,Trojan-Ransom.Win32.Phny
+html_<p>,False,,* Unique Kaspersky users attacked by the specific ransomware Trojan family as a percentage of all unique users attacked by this type of threat.
+html_<p>,False,,"In Q2 2026, Kaspersky solutions detected 6067 new miner variants, almost twice the number for the previous reporting period."
+html_<p>,False,,"Number of new miner modifications, Q2 2026 ( download )"
+html_<p>,False,,"In Q2, we detected attacks using miner programs on the computers of 213,003 unique Kaspersky users worldwide."
+html_<p>,False,,"Number of unique users attacked by miners, Q2 2026 ( download )"
+html_<tr>,False,,1 Mali 1.56
+html_<tr>,False,,2 Senegal 1.54
+html_<td>,False,,Senegal
+html_<tr>,False,,3 Tanzania 1.32
+html_<td>,False,,Tanzania
+html_<tr>,False,,4 Panama 1.04
+html_<td>,False,,Panama
+html_<tr>,False,,5 Bangladesh 1.03
+html_<tr>,False,,6 Ethiopia 0.87
+html_<td>,False,,Ethiopia
+html_<tr>,False,,7 Costa Rica 0.67
+html_<td>,False,,Costa Rica
+html_<tr>,False,,8 Bolivia 0.67
+html_<td>,False,,Bolivia
+html_<tr>,False,,9 Côte d’Ivoire 0.65
+html_<td>,False,,Côte d’Ivoire
+html_<tr>,False,,10 Kazakhstan 0.62
+html_<td>,False,,Kazakhstan
+html_<p>,False,,"* Excluded are countries and territories with relatively few (under 50,000) Kaspersky users. ** Unique users whose computers were attacked by miners as a percentage of all unique users of Kaspersky products in the country/territory."
+html_<p>,False,,"In April, Aikido researchers reported a new attack by the GlassWorm stealer, which was distributed via malicious IDE extensions on the Open VSX Registry. The payload operated by installing a secondary malicious extension across all installed IDE environments on the host machine. Ultimately, this second-stage implant exfiltrated crypto wallet data, environment variables, and other secrets. It also installed a RAT on the infected device."
+html_<p>,False,,"In May, Socket researchers uncovered a supply chain compromise involving the popular npm package art-template. As a result of the breach, the weaponized package injected the Coruna exploit kit into web applications it was used to build. Coruna targets iOS devices."
+html_<p>,False,,* Unique users who encountered this malware as a percentage of all attacked users of Kaspersky security solutions for macOS ( download )
+html_<p>,False,,* Data for the previous quarter may differ slightly from previously published data due to some verdicts being retrospectively revised.
+html_<p>,False,,"Detections of PasivRobber spyware continued their downward trend. Meanwhile, adware and traffic-routing utilities (categorized as NetTool) rose to the top of the rankings. Additionally, Q2 saw a noticeable spike in detections for the DirtyCow exploit frequently leveraged for iPhone jailbreaking."
+html_<td>,False,,Country/territory
+html_<td>,False,,%* Q1 2026
+html_<td>,False,,%* Q2 2026
+html_<tr>,False,,Brazil 1.13 1.13
+html_<td>,False,,Brazil
+html_<tr>,False,,China 1.04 1.28
+html_<tr>,False,,Hong Kong 0.92 0.49
+html_<td>,False,,Hong Kong
+html_<tr>,False,,Singapore 0.85 0.19
+html_<td>,False,,Singapore
+html_<tr>,False,,France 0.62 1.18
+html_<td>,False,,France
+html_<tr>,False,,Mexico 0.43 0.72
+html_<td>,False,,Mexico
+html_<tr>,False,,India 0.41 0.42
+html_<td>,False,,India
+html_<tr>,False,,Thailand 0.40 0.24
+html_<td>,False,,Thailand
+html_<tr>,False,,Germany 0.33 0.71
+html_<td>,False,,Germany
+html_<tr>,False,,The Netherlands 0.31 0.62
+html_<td>,False,,The Netherlands
+html_<p>,False,,* Unique users who encountered threats to macOS as a percentage of all unique Kaspersky users in the country/territory.
+html_<p>,False,,This section presents statistics on attacks targeting Kaspersky IoT honeypots. The geographic data on attack sources is based on the IP addresses of attacking devices.
+html_<p>,False,,"In Q2 2026, the breakdown of attacking devices and sessions that targeted Kaspersky honeypots by protocol was as follows:"
+html_<p>,False,,Distribution of attacked services by number of unique IP addresses of attacking devices ( download )
+html_<p>,False,,The share of SSH attacks saw a slight uptick compared to the previous quarter.
+html_<p>,False,,Distribution of cybercriminal sessions in Kaspersky honeypots ( download )
+html_<p>,False,,"Share of each threat delivered to an infected device as a result of a successful attack, out of the total number of threats delivered ( download )"
+html_<p>,False,,"As is typically the case, Mirai botnet variants continue to dominate the IoT threat landscape. Activity of another prominent botnet, Prometei, also saw an increase."
+html_<p>,False,,"the Netherlands, Germany, and The United States accounted for the highest proportions of SSH-based attacks during this period. While the top three countries remained the same as last quarter, their relative rankings shifted."
+html_<tr>,False,,Country/territory Q1 2026 Q2 2026
+html_<td>,False,,Q1 2026
+html_<td>,False,,Q2 2026
+html_<tr>,True,"17.57%, 21.18%",The Netherlands 17.57% 21.18%
+html_<td>,True,17.57%,17.57%
+html_<td>,True,21.18%,21.18%
+html_<tr>,True,"10.34%, 16.73%",Germany 10.34% 16.73%
+html_<td>,True,10.34%,10.34%
+html_<td>,True,16.73%,16.73%
+html_<tr>,True,"23.74%, 6.76%",United States 23.74% 6.76%
+html_<td>,False,,United States
+html_<td>,True,23.74%,23.74%
+html_<td>,True,6.76%,6.76%
+html_<tr>,True,"1.10%, 5.50%",Bulgaria 1.10% 5.50%
+html_<td>,False,,Bulgaria
+html_<td>,True,1.10%,1.10%
+html_<td>,True,5.50%,5.50%
+html_<tr>,True,"2.09%, 4.93%",Sweden 2.09% 4.93%
+html_<td>,False,,Sweden
+html_<td>,True,2.09%,2.09%
+html_<td>,True,4.93%,4.93%
+html_<tr>,True,"6.34%, 4.67%",Panama 6.34% 4.67%
+html_<td>,True,6.34%,6.34%
+html_<td>,True,4.67%,4.67%
+html_<tr>,True,"0.16%, 4.62%",Luxembourg 0.16% 4.62%
+html_<td>,False,,Luxembourg
+html_<td>,True,0.16%,0.16%
+html_<td>,True,4.62%,4.62%
+html_<tr>,True,"5.82%, 4.06%",Romania 5.82% 4.06%
+html_<td>,False,,Romania
+html_<td>,True,5.82%,5.82%
+html_<td>,True,4.06%,4.06%
+html_<tr>,True,"3.50%, 3.91%",Vietnam 3.50% 3.91%
+html_<td>,False,,Vietnam
+html_<td>,True,3.50%,3.50%
+html_<td>,True,3.91%,3.91%
+html_<tr>,True,"6.05%, 2.78%",India 6.05% 2.78%
+html_<td>,True,6.05%,6.05%
+html_<td>,True,2.78%,2.78%
+html_<p>,False,,"The percentage of Telnet-based attacks originating from Pakistan continued to climb, knocking China down to second place."
+html_<tr>,True,"27.31%, 36.60%",Pakistan 27.31% 36.60%
+html_<td>,True,27.31%,27.31%
+html_<td>,True,36.60%,36.60%
+html_<tr>,True,"39.54%, 35.62%",China 39.54% 35.62%
+html_<td>,True,39.54%,39.54%
+html_<td>,True,35.62%,35.62%
+html_<tr>,True,"8.25%, 8.75%",Russian Federation 8.25% 8.75%
+html_<td>,False,,Russian Federation
+html_<td>,True,8.25%,8.25%
+html_<td>,True,8.75%,8.75%
+html_<tr>,True,"4.66%, 4.19%",India 4.66% 4.19%
+html_<td>,True,4.66%,4.66%
+html_<td>,True,4.19%,4.19%
+html_<tr>,True,"3.30%, 3.34%",Brazil 3.30% 3.34%
+html_<td>,True,3.30%,3.30%
+html_<td>,True,3.34%,3.34%
+html_<tr>,True,"0.45%, 3.03%",United States 0.45% 3.03%
+html_<td>,True,0.45%,0.45%
+html_<td>,True,3.03%,3.03%
+html_<tr>,True,"6.71%, 1.52%",Indonesia 6.71% 1.52%
+html_<td>,True,6.71%,6.71%
+html_<td>,True,1.52%,1.52%
+html_<tr>,True,"0.36%, 0.95%",Philippines 0.36% 0.95%
+html_<td>,False,,Philippines
+html_<td>,True,0.36%,0.36%
+html_<td>,True,0.95%,0.95%
+html_<tr>,True,"0.17%, 0.84%",France 0.17% 0.84%
+html_<td>,True,0.17%,0.17%
+html_<td>,True,0.84%,0.84%
+html_<tr>,True,"0.55%, 0.66%",Thailand 0.55% 0.66%
+html_<td>,True,0.55%,0.55%
+html_<td>,True,0.66%,0.66%
+html_<p>,False,,"The statistics in this section are based on detection verdicts by Web Anti-Virus, which protects users when suspicious objects are downloaded from malicious or infected web pages. These malicious pages are purposefully created by cybercriminals. Websites that host user-generated content, such as message boards, as well as compromised legitimate sites, can become infected."
+html_<p>,False,,"The following statistics show the distribution by country/territory of the sources of internet attacks blocked by Kaspersky products on user computers (web pages redirecting to exploits, sites containing exploits and other malware, botnet C&C centers, and so on). One or more web-based attacks could originate from each unique host."
+html_<p>,False,,"To determine the geographic source of web attacks, we matched the domain name with the real IP address where the domain is hosted, then identified the geographic location of that IP address (GeoIP)."
+html_<p>,False,,"In Q2 2026, Kaspersky solutions blocked 399,312,961 attacks launched from internet resources worldwide. Web Anti-Virus was triggered by 52,850,592 unique URLs."
+html_<p>,False,,"Web-based attacks by country/territory, Q1 2026 ( download )"
+html_<p>,False,,"To assess the risk of malware infection via the internet for users’ computers in different countries and territories, we calculated the share of Kaspersky users in each location on whose computers Web Anti-Virus was triggered during the reporting period. The resulting data provides an indication of the aggressiveness of the environment in which computers operate in different countries and territories."
+html_<p>,False,,"This ranked list includes only attacks by malicious objects classified as Malware. Our calculations leave out Web Anti-Virus detections of potentially dangerous or unwanted programs, such as RiskTool or adware."
+html_<tr>,False,,1 Bangladesh 11.71
+html_<td>,False,,11.71
+html_<tr>,False,,2 India 7.40
+html_<tr>,False,,3 Tajikistan 7.13
+html_<tr>,False,,4 Venezuela 7.05
+html_<td>,False,,Venezuela
+html_<tr>,False,,5 New Zealand 6.58
+html_<td>,False,,New Zealand
+html_<tr>,False,,6 Vietnam 6.34
+html_<tr>,False,,7 Taiwan 6.28
+html_<td>,False,,Taiwan
+html_<tr>,False,,8 Belgium 6.24
+html_<td>,False,,Belgium
+html_<tr>,False,,9 France 5.97
+html_<tr>,False,,10 Hungary 5.92
+html_<td>,False,,Hungary
+html_<tr>,False,,11 Nepal 5.91
+html_<td>,False,,Nepal
+html_<tr>,False,,12 Portugal 5.86
+html_<td>,False,,Portugal
+html_<tr>,False,,13 Italy 5.77
+html_<td>,False,,Italy
+html_<tr>,False,,14 Costa Rica 5.72
+html_<tr>,False,,15 Canada 5.65
+html_<td>,False,,Canada
+html_<tr>,False,,16 Qatar 5.61
+html_<td>,False,,Qatar
+html_<tr>,False,,17 Dominican Republic 5.52
+html_<td>,False,,Dominican Republic
+html_<tr>,False,,18 Palestine 5.48
+html_<td>,False,,Palestine
+html_<tr>,False,,19 Greece 5.47
+html_<td>,False,,Greece
+html_<tr>,False,,20 UAE 5.43
+html_<p>,False,,"* Excluded are countries and territories with relatively few (under 10,000) Kaspersky product users. ** Unique users targeted by web-based Malware attacks as a percentage of all unique users of Kaspersky products in the country/territory."
+html_<p>,False,,"Statistics on local infections of user computers are an important indicator. They include objects that penetrated the target computer by infecting files or removable media, or initially made their way onto the computer in non-open form. Examples of the latter are programs in complex installers and encrypted files."
+html_<p>,False,,"In Q2 2026, our File Anti-Virus detected 16,986,351 malicious and potentially unwanted objects."
+html_<p>,False,,"For each country and territory, we calculated the percentage of Kaspersky users whose computers had the File Anti-Virus triggered at least once during the reporting period. These statistics reflect the level of personal computer infection in different countries."
+html_<p>,False,,"Note that this ranked list includes only attacks by malicious objects classified as Malware. Our calculations leave out File Anti-Virus detections of potentially dangerous or unwanted programs, such as RiskTool or adware."
+html_<tr>,False,,1 Turkmenistan 46.38
+html_<td>,False,,46.38
+html_<tr>,False,,2 Cuba 29.70
+html_<td>,False,,29.70
+html_<tr>,False,,3 Tajikistan 28.46
+html_<td>,False,,28.46
+html_<tr>,False,,4 Afghanistan 28.19
+html_<td>,False,,Afghanistan
+html_<td>,False,,28.19
+html_<tr>,False,,5 Yemen 27.85
+html_<td>,False,,Yemen
+html_<td>,False,,27.85
+html_<tr>,False,,6 Burundi 26.82
+html_<td>,False,,Burundi
+html_<td>,False,,26.82
+html_<tr>,False,,7 Mozambique 25.01
+html_<td>,False,,25.01
+html_<tr>,False,,8 Republic of the Congo 24.88
+html_<td>,False,,Republic of the Congo
+html_<td>,False,,24.88
+html_<tr>,False,,9 Syria 23.17
+html_<td>,False,,Syria
+html_<td>,False,,23.17
+html_<tr>,False,,10 Uzbekistan 22.49
+html_<td>,False,,Uzbekistan
+html_<td>,False,,22.49
+html_<tr>,False,,11 China 21.92
+html_<td>,False,,21.92
+html_<tr>,False,,12 Nicaragua 21.60
+html_<td>,False,,Nicaragua
+html_<td>,False,,21.60
+html_<tr>,False,,13 Cameroon 21.47
+html_<td>,False,,21.47
+html_<tr>,False,,14 Bangladesh 20.43
+html_<td>,False,,20.43
+html_<tr>,False,,15 Democratic Republic of the Congo 20.25
+html_<td>,False,,Democratic Republic of the Congo
+html_<td>,False,,20.25
+html_<tr>,False,,16 Algeria 19.78
+html_<td>,False,,Algeria
+html_<td>,False,,19.78
+html_<tr>,False,,17 Uganda 19.48
+html_<td>,False,,Uganda
+html_<td>,False,,19.48
+html_<tr>,False,,18 Ethiopia 18.57
+html_<td>,False,,18.57
+html_<tr>,False,,19 Tanzania 18.54
+html_<td>,False,,18.54
+html_<tr>,False,,20 Mali 18.53
+html_<td>,False,,18.53
+html_<p>,False,,"* Excluded are countries and territories with relatively few (under 10,000) Kaspersky users. ** Unique users on whose computers Malware local threats were blocked, as a percentage of all unique users of Kaspersky products in the country/territory."
+html_<p>,True,10.78%,Russia scored 10.78% in these rankings.
+html_<li>,False,,Linux
+html_<li>,False,,Microsoft Windows
+html_<li>,False,,Malware Statistics
+html_<li>,False,,Apple MacOS
+html_<li>,False,,Antivirus Technologies
+html_<li>,False,,Trojan
+html_<li>,False,,Internet of Things
+html_<li>,False,,Mirai
+html_<li>,False,,Honeypot
+html_<li>,False,,Miner
+html_<li>,False,,Trojan-Spy
+html_<p>,False,,IT threat evolution in Q2 2026. Non-mobile statistics
+html_<p>,False,,Your email address will not be published. Required fields are marked *
+html_<p>,False,,Name *
+html_<p>,False,,Email *
+html_<p>,False,,Cancel
+html_<p>,False,,This site uses Akismet to reduce spam. Learn how your comment data is processed.
+html_<p>,False,,GReAT webinars
+html_<li>,False,,Boris Larin
+html_<li>,False,,Denis Legezo
+html_<li>,False,,John Hultquist
+html_<li>,False,,Brian Bartholomew
+html_<li>,False,,Suguru Ishimaru
+html_<li>,False,,Vitaly Kamluk
+html_<li>,False,,Seongsu Park
+html_<li>,False,,Yusuke Niwa
+html_<li>,False,,Motohiko Sato
+html_<li>,False,,Marco Preuss
+html_<li>,False,,Costin Raiu
+html_<li>,False,,Kurt Baumgartner
+html_<li>,False,,Dan Demeter
+html_<li>,False,,Yaroslav Shmelev
+html_<li>,False,,Ivan Kwiatkowski
+html_<li>,False,,Maher Yamout
+html_<li>,False,,Noushin Shabab
+html_<li>,False,,Pierre Delcher
+html_<li>,False,,Félix Aime
+html_<li>,False,,Giampaolo Dedola
+html_<li>,False,,Santiago Pontiroli
+html_<li>,False,,Dmitry Bestuzhev
+html_<li>,False,,Ariel Jungheit
+html_<li>,False,,Fabio Assolini
+html_<p>,False,,From the same authors
+html_<p>,False,,In the same category
+html_<p>,False,,Security technologies
+html_<li>,False,,Matvey Bukhtoyarov
+html_<li>,False,,Kaspersky Security Services
+html_<p>,False,,Research
+html_<li>,False,,Dmitry Anikin
+html_<li>,False,,Denis Kulik
+html_<li>,False,,Kaspersky
+html_<p>,False,,Kaspersky Security Bulletin
+html_<p>,False,,Cyberthreat talks
+html_<li>,False,,Joao Brandao
+html_<li>,False,,Kseniya Kudasheva
+html_<p>,False,,Technologies and services
+html_<li>,False,,Anderson Gontijo
+html_<li>,False,,Hashim Geoffrey
+html_<li>,False,,Yuri Kharlamov
+html_<p>,False,,Trainings and workshops
+html_<li>,False,,Roman Nazarov
+html_<li>,False,,Mateus Salgado
+html_<li>,False,,Igor Kuznetsov
+html_<li>,False,,Maria Stepina
+html_<p>,False,,"In part 2 of our analysis of the recently uncovered Operation ShadowCloud, we discuss the GraphDoor backdoor, additional plug-ins, and technical attribution."
+html_<p>,False,,"In part 1 of our analysis of the recently uncovered Operation ShadowCloud, we discuss the initial infection stage, the GitDoor backdoor using GitHub as a C2, and the shellcode families it loads."
+html_<p>,False,,Kaspersky researchers have discovered new Mirage Kitten attacks using previously undocumented malware families: NodeRabbit in Node.js and PollCat in JavaScript.
+html_<p>,False,,"Our experts discovered a new CoolClient backdoor variant with a kernel-mode rootkit driver that hides malicious processes, files, and network connections from security tools and threat analysts."
+html_<p>,False,,© 2026 AO Kaspersky Lab. All Rights Reserved. Registered trademarks and service marks are the property of their respective owners.
+html_<li>,False,,Privacy Policy
+html_<li>,False,,Terms of use
+html_<li>,False,,License Agreement
+html_<li>,False,,Cookies

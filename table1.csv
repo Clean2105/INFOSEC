@@ -1,0 +1,57 @@
+﻿source,has_percent,is_intl,percent_values,content
+BLOCK.csv,True,True,4.54%,"On average during the quarter, 4.54% of users’ computers worldwide were subjected to at least one Malware web attack."
+BLOCK.csv,True,True,10.93%,"On average worldwide, Malware local threats were detected at least once on 10.93% of users’ computers during Q2."
+html_<tr>,True,True,2026 %,Country/territory %* Q1 2026 %* Q2 2026
+html_<p>,True,True,4.54%,"On average during the quarter, 4.54% of users’ computers worldwide were subjected to at least one Malware web attack."
+html_<p>,True,True,10.93%,"On average worldwide, Malware local threats were detected at least once on 10.93% of users’ computers during Q2."
+table_5.csv,True,False,"17.57%, 21.18%",The Netherlands | 17.57% | 21.18%
+table_5.csv,True,False,"10.34%, 16.73%",Germany | 10.34% | 16.73%
+table_5.csv,True,False,"23.74%, 6.76%",United States | 23.74% | 6.76%
+table_5.csv,True,False,"1.10%, 5.50%",Bulgaria | 1.10% | 5.50%
+table_5.csv,True,False,"2.09%, 4.93%",Sweden | 2.09% | 4.93%
+table_5.csv,True,False,"6.34%, 4.67%",Panama | 6.34% | 4.67%
+table_5.csv,True,False,"0.16%, 4.62%",Luxembourg | 0.16% | 4.62%
+table_5.csv,True,False,"5.82%, 4.06%",Romania | 5.82% | 4.06%
+table_5.csv,True,False,"3.50%, 3.91%",Vietnam | 3.50% | 3.91%
+table_5.csv,True,False,"6.05%, 2.78%",India | 6.05% | 2.78%
+table_6.csv,True,False,"27.31%, 36.60%",Pakistan | 27.31% | 36.60%
+table_6.csv,True,False,"39.54%, 35.62%",China | 39.54% | 35.62%
+table_6.csv,True,False,"8.25%, 8.75%",Russian Federation | 8.25% | 8.75%
+table_6.csv,True,False,"4.66%, 4.19%",India | 4.66% | 4.19%
+table_6.csv,True,False,"3.30%, 3.34%",Brazil | 3.30% | 3.34%
+table_6.csv,True,False,"0.45%, 3.03%",United States | 0.45% | 3.03%
+table_6.csv,True,False,"6.71%, 1.52%",Indonesia | 6.71% | 1.52%
+table_6.csv,True,False,"0.36%, 0.95%",Philippines | 0.36% | 0.95%
+table_6.csv,True,False,"0.17%, 0.84%",France | 0.17% | 0.84%
+table_6.csv,True,False,"0.55%, 0.66%",Thailand | 0.55% | 0.66%
+ROWS.csv,True,False,"17.57%, 21.18%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 5 | 2 | The Netherlands | 17.57% | 21.18%
+ROWS.csv,True,False,"10.34%, 16.73%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 5 | 3 | Germany | 10.34% | 16.73%
+ROWS.csv,True,False,"23.74%, 6.76%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 5 | 4 | United States | 23.74% | 6.76%
+ROWS.csv,True,False,"1.10%, 5.50%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 5 | 5 | Bulgaria | 1.10% | 5.50%
+ROWS.csv,True,False,"2.09%, 4.93%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 5 | 6 | Sweden | 2.09% | 4.93%
+ROWS.csv,True,False,"6.34%, 4.67%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 5 | 7 | Panama | 6.34% | 4.67%
+ROWS.csv,True,False,"0.16%, 4.62%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 5 | 8 | Luxembourg | 0.16% | 4.62%
+ROWS.csv,True,False,"5.82%, 4.06%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 5 | 9 | Romania | 5.82% | 4.06%
+ROWS.csv,True,False,"3.50%, 3.91%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 5 | 10 | Vietnam | 3.50% | 3.91%
+ROWS.csv,True,False,"6.05%, 2.78%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 5 | 11 | India | 6.05% | 2.78%
+ROWS.csv,True,False,"27.31%, 36.60%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 6 | 2 | Pakistan | 27.31% | 36.60%
+ROWS.csv,True,False,"39.54%, 35.62%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 6 | 3 | China | 39.54% | 35.62%
+ROWS.csv,True,False,"8.25%, 8.75%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 6 | 4 | Russian Federation | 8.25% | 8.75%
+ROWS.csv,True,False,"4.66%, 4.19%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 6 | 5 | India | 4.66% | 4.19%
+ROWS.csv,True,False,"3.30%, 3.34%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 6 | 6 | Brazil | 3.30% | 3.34%
+ROWS.csv,True,False,"0.45%, 3.03%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 6 | 7 | United States | 0.45% | 3.03%
+ROWS.csv,True,False,"6.71%, 1.52%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 6 | 8 | Indonesia | 6.71% | 1.52%
+ROWS.csv,True,False,"0.36%, 0.95%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 6 | 9 | Philippines | 0.36% | 0.95%
+ROWS.csv,True,False,"0.17%, 0.84%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 6 | 10 | France | 0.17% | 0.84%
+ROWS.csv,True,False,"0.55%, 0.66%",https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | table | 6 | 11 | Thailand | 0.55% | 0.66%
+ROWS.csv,True,False,15%,https://securelist.com/malware-report-q2-2026-pc-iot-statistics/120960/ | ul | 43 | 6 | 15% of all ransomware victims whose data was published on threat actors’ data leak sites (DLS) were attacked by Qilin.
+BLOCK.csv,True,False,15%,15% of all ransomware victims whose data was published on threat actors’ data leak sites (DLS) were attacked by Qilin.
+BLOCK.csv,True,False,"14.57%, 7.80%, 6.88%",This section highlights the most prolific ransomware gangs by number of victims added to each group’s DLS. Qilin reclaimed the top spot (accounting for 14.57% of total listings) after placing second last quarter. It is followed by the Akira ransomware (7.80%) and the DragonForce RaaS group (6.88%).
+BLOCK.csv,True,False,10.78%,Russia scored 10.78% in these rankings.
+html_<li>,True,False,15%,15% of all ransomware victims whose data was published on threat actors’ data leak sites (DLS) were attacked by Qilin.
+html_<p>,True,False,"14.57%, 7.80%, 6.88%",This section highlights the most prolific ransomware gangs by number of victims added to each group’s DLS. Qilin reclaimed the top spot (accounting for 14.57% of total listings) after placing second last quarter. It is followed by the Akira ransomware (7.80%) and the DragonForce RaaS group (6.88%).
+html_<tr>,True,False,"17.57%, 21.18%",The Netherlands 17.57% 21.18%
+html_<td>,True,False,17.57%,17.57%
+html_<td>,True,False,21.18%,21.18%
+html_<tr>,True,False,"10.34%, 16.73%",Germany 10.34% 16.73%
+html_<td>,True,False,10.34%,10.34%

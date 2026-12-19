@@ -1,0 +1,182 @@
+[
+  {
+    "ID_COUNTRY": 1,
+    "COUNTRY": "International / Global",
+    "Percent_country": "4.54%",
+    "Second_percent": null
+  },
+  {
+    "ID_COUNTRY": 2,
+    "COUNTRY": "International / Global",
+    "Percent_country": "10.93%",
+    "Second_percent": null
+  },
+  {
+    "ID_COUNTRY": 3,
+    "COUNTRY": "International / Global",
+    "Percent_country": "2026 %",
+    "Second_percent": null
+  },
+  {
+    "ID_COUNTRY": 4,
+    "COUNTRY": "International / Global",
+    "Percent_country": "4.54%",
+    "Second_percent": null
+  },
+  {
+    "ID_COUNTRY": 5,
+    "COUNTRY": "International / Global",
+    "Percent_country": "10.93%",
+    "Second_percent": null
+  },
+  {
+    "ID_COUNTRY": 6,
+    "COUNTRY": "Netherlands",
+    "Percent_country": "17.57%",
+    "Second_percent": "21.18%"
+  },
+  {
+    "ID_COUNTRY": 7,
+    "COUNTRY": "Germany",
+    "Percent_country": "10.34%",
+    "Second_percent": "16.73%"
+  },
+  {
+    "ID_COUNTRY": 8,
+    "COUNTRY": "United States",
+    "Percent_country": "23.74%",
+    "Second_percent": "6.76%"
+  },
+  {
+    "ID_COUNTRY": 9,
+    "COUNTRY": "Unspecified",
+    "Percent_country": "1.10%",
+    "Second_percent": "5.50%"
+  },
+  {
+    "ID_COUNTRY": 10,
+    "COUNTRY": "Unspecified",
+    "Percent_country": "2.09%",
+    "Second_percent": "4.93%"
+  },
+  {
+    "ID_COUNTRY": 11,
+    "COUNTRY": "Unspecified",
+    "Percent_country": "6.34%",
+    "Second_percent": "4.67%"
+  },
+  {
+    "ID_COUNTRY": 12,
+    "COUNTRY": "Unspecified",
+    "Percent_country": "0.16%",
+    "Second_percent": "4.62%"
+  },
+  {
+    "ID_COUNTRY": 13,
+    "COUNTRY": "Unspecified",
+    "Percent_country": "5.82%",
+    "Second_percent": "4.06%"
+  },
+  {
+    "ID_COUNTRY": 14,
+    "COUNTRY": "Vietnam",
+    "Percent_country": "3.50%",
+    "Second_percent": "3.91%"
+  },
+  {
+    "ID_COUNTRY": 15,
+    "COUNTRY": "India",
+    "Percent_country": "6.05%",
+    "Second_percent": "2.78%"
+  },
+  {
+    "ID_COUNTRY": 16,
+    "COUNTRY": "Unspecified",
+    "Percent_country": "27.31%",
+    "Second_percent": "36.60%"
+  },
+  {
+    "ID_COUNTRY": 17,
+    "COUNTRY": "China",
+    "Percent_country": "39.54%",
+    "Second_percent": "35.62%"
+  },
+  {
+    "ID_COUNTRY": 18,
+    "COUNTRY": "Unspecified",
+    "Percent_country": "8.25%",
+    "Second_percent": "8.75%"
+  },
+  {
+    "ID_COUNTRY": 19,
+    "COUNTRY": "India",
+    "Percent_country": "4.66%",
+    "Second_percent": "4.19%"
+  },
+  {
+    "ID_COUNTRY": 20,
+    "COUNTRY": "Brazil",
+    "Percent_country": "3.30%",
+    "Second_percent": "3.34%"
+  },
+  {
+    "ID_COUNTRY": 21,
+    "COUNTRY": "United States",
+    "Percent_country": "0.45%",
+    "Second_percent": "3.03%"
+  },
+  {
+    "ID_COUNTRY": 22,
+    "COUNTRY": "Indonesia",
+    "Percent_country": "6.71%",
+    "Second_percent": "1.52%"
+  },
+  {
+    "ID_COUNTRY": 23,
+    "COUNTRY": "Unspecified",
+    "Percent_country": "0.36%",
+    "Second_percent": "0.95%"
+  },
+  {
+    "ID_COUNTRY": 24,
+    "COUNTRY": "France",
+    "Percent_country": "0.17%",
+    "Second_percent": "0.84%"
+  },
+  {
+    "ID_COUNTRY": 25,
+    "COUNTRY": "Thailand",
+    "Percent_country": "0.55%",
+    "Second_percent": "0.66%"
+  },
+  {
+    "ID_COUNTRY": 26,
+    "COUNTRY": "Netherlands",
+    "Percent_country": "17.57%",
+    "Second_percent": "21.18%"
+  },
+  {
+    "ID_COUNTRY": 27,
+    "COUNTRY": "Germany",
+    "Percent_country": "10.34%",
+    "Second_percent": "16.73%"
+  },
+  {
+    "ID_COUNTRY": 28,
+    "COUNTRY": "United States",
+    "Percent_country": "23.74%",
+    "Second_percent": "6.76%"
+  },
+  {
+    "ID_COUNTRY": 29,
+    "COUNTRY": "Unspecified",
+    "Percent_country": "1.10%",
+    "Second_percent": "5.50%"
+  },
+  {
+    "ID_COUNTRY": 30,
+    "COUNTRY": "Unspecified",
+    "Percent_country": "2.09%",
+    "Second_percent": "4.93%"
+  }
+]

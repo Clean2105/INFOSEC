@@ -1,0 +1,182 @@
+[
+  {
+    "ID_COUNTRY": 1,
+    "COUNTRY": "International / Global",
+    "Tong_phan_tram": 4.54,
+    "Trung_binh_phan_tram": 4.54
+  },
+  {
+    "ID_COUNTRY": 2,
+    "COUNTRY": "International / Global",
+    "Tong_phan_tram": 10.93,
+    "Trung_binh_phan_tram": 10.93
+  },
+  {
+    "ID_COUNTRY": 3,
+    "COUNTRY": "International / Global",
+    "Tong_phan_tram": NaN,
+    "Trung_binh_phan_tram": NaN
+  },
+  {
+    "ID_COUNTRY": 4,
+    "COUNTRY": "International / Global",
+    "Tong_phan_tram": 4.54,
+    "Trung_binh_phan_tram": 4.54
+  },
+  {
+    "ID_COUNTRY": 5,
+    "COUNTRY": "International / Global",
+    "Tong_phan_tram": 10.93,
+    "Trung_binh_phan_tram": 10.93
+  },
+  {
+    "ID_COUNTRY": 6,
+    "COUNTRY": "Netherlands",
+    "Tong_phan_tram": 38.75,
+    "Trung_binh_phan_tram": 19.375
+  },
+  {
+    "ID_COUNTRY": 7,
+    "COUNTRY": "Germany",
+    "Tong_phan_tram": 27.07,
+    "Trung_binh_phan_tram": 13.535
+  },
+  {
+    "ID_COUNTRY": 8,
+    "COUNTRY": "United States",
+    "Tong_phan_tram": 30.5,
+    "Trung_binh_phan_tram": 15.25
+  },
+  {
+    "ID_COUNTRY": 9,
+    "COUNTRY": "Unspecified",
+    "Tong_phan_tram": 6.6,
+    "Trung_binh_phan_tram": 3.3
+  },
+  {
+    "ID_COUNTRY": 10,
+    "COUNTRY": "Unspecified",
+    "Tong_phan_tram": 7.02,
+    "Trung_binh_phan_tram": 3.51
+  },
+  {
+    "ID_COUNTRY": 11,
+    "COUNTRY": "Unspecified",
+    "Tong_phan_tram": 11.01,
+    "Trung_binh_phan_tram": 5.505
+  },
+  {
+    "ID_COUNTRY": 12,
+    "COUNTRY": "Unspecified",
+    "Tong_phan_tram": 4.78,
+    "Trung_binh_phan_tram": 2.39
+  },
+  {
+    "ID_COUNTRY": 13,
+    "COUNTRY": "Unspecified",
+    "Tong_phan_tram": 9.88,
+    "Trung_binh_phan_tram": 4.94
+  },
+  {
+    "ID_COUNTRY": 14,
+    "COUNTRY": "Vietnam",
+    "Tong_phan_tram": 7.41,
+    "Trung_binh_phan_tram": 3.705
+  },
+  {
+    "ID_COUNTRY": 15,
+    "COUNTRY": "India",
+    "Tong_phan_tram": 8.83,
+    "Trung_binh_phan_tram": 4.415
+  },
+  {
+    "ID_COUNTRY": 16,
+    "COUNTRY": "Unspecified",
+    "Tong_phan_tram": 63.91,
+    "Trung_binh_phan_tram": 31.955
+  },
+  {
+    "ID_COUNTRY": 17,
+    "COUNTRY": "China",
+    "Tong_phan_tram": 75.16,
+    "Trung_binh_phan_tram": 37.58
+  },
+  {
+    "ID_COUNTRY": 18,
+    "COUNTRY": "Unspecified",
+    "Tong_phan_tram": 17.0,
+    "Trung_binh_phan_tram": 8.5
+  },
+  {
+    "ID_COUNTRY": 19,
+    "COUNTRY": "India",
+    "Tong_phan_tram": 8.85,
+    "Trung_binh_phan_tram": 4.425
+  },
+  {
+    "ID_COUNTRY": 20,
+    "COUNTRY": "Brazil",
+    "Tong_phan_tram": 6.64,
+    "Trung_binh_phan_tram": 3.32
+  },
+  {
+    "ID_COUNTRY": 21,
+    "COUNTRY": "United States",
+    "Tong_phan_tram": 3.48,
+    "Trung_binh_phan_tram": 1.74
+  },
+  {
+    "ID_COUNTRY": 22,
+    "COUNTRY": "Indonesia",
+    "Tong_phan_tram": 8.23,
+    "Trung_binh_phan_tram": 4.115
+  },
+  {
+    "ID_COUNTRY": 23,
+    "COUNTRY": "Unspecified",
+    "Tong_phan_tram": 1.31,
+    "Trung_binh_phan_tram": 0.655
+  },
+  {
+    "ID_COUNTRY": 24,
+    "COUNTRY": "France",
+    "Tong_phan_tram": 1.01,
+    "Trung_binh_phan_tram": 0.505
+  },
+  {
+    "ID_COUNTRY": 25,
+    "COUNTRY": "Thailand",
+    "Tong_phan_tram": 1.21,
+    "Trung_binh_phan_tram": 0.605
+  },
+  {
+    "ID_COUNTRY": 26,
+    "COUNTRY": "Netherlands",
+    "Tong_phan_tram": 38.75,
+    "Trung_binh_phan_tram": 19.375
+  },
+  {
+    "ID_COUNTRY": 27,
+    "COUNTRY": "Germany",
+    "Tong_phan_tram": 27.07,
+    "Trung_binh_phan_tram": 13.535
+  },
+  {
+    "ID_COUNTRY": 28,
+    "COUNTRY": "United States",
+    "Tong_phan_tram": 30.5,
+    "Trung_binh_phan_tram": 15.25
+  },
+  {
+    "ID_COUNTRY": 29,
+    "COUNTRY": "Unspecified",
+    "Tong_phan_tram": 6.6,
+    "Trung_binh_phan_tram": 3.3
+  },
+  {
+    "ID_COUNTRY": 30,
+    "COUNTRY": "Unspecified",
+    "Tong_phan_tram": 7.02,
+    "Trung_binh_phan_tram": 3.51
+  }
+]

@@ -1,0 +1,12 @@
+﻿col_1,col_2,col_3,col_4
+,Name,Verdict,%*
+1,(generic verdict),Trojan-Ransom.Win32.Gen,28.02
+2,WannaCry,Trojan-Ransom.Win32.Wanna,7.14
+3,(generic verdict),Trojan-Ransom.Win32.Crypren,6.27
+4,(generic verdict),Trojan-Ransom.Win32.Agent,4.89
+5,(generic verdict),Trojan-Ransom.Win32.Encoder,4.65
+6,(generic verdict),Trojan-Ransom.Python.Agent,3.07
+7,(generic verdict),Trojan-Ransom.Win32.Crypmod,2.70
+8,(generic verdict),Trojan-Ransom.MSIL.Agent,2.45
+9,PolyRansom/VirLock,Virus.Win32.PolyRansom / Trojan-Ransom.Win32.PolyRansom,2.31
+10,(generic verdict),Trojan-Ransom.Win32.Phny,2.12
